@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Тёплые монолитные дома</title>
-<meta name="claude:search" content="Черновик одностраничного сайта строителя частных тёплых монолитных домов из открытого бетона. Посетитель видит технологию стены, цены рынка по стадиям, работы бригады и проходит квиз-расчёт стоимости. Похоже на лендинг строительной компании с калькулятором.">
+<meta name="claude:search" content="Черновик одностраничного сайта строителя частных тёплых монолитных домов из открытого бетона. Посетитель видит технологию стены, цены по стадиям, работы бригады и проходит квиз-расчёт стоимости. Похоже на лендинг строительной компании с калькулятором.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600;700&display=swap">
 <style>
@@ -102,7 +102,7 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 </style>
 </head>
 <body>
-<div class="draft">Черновик сайта. Цены — ориентир рынка, не оферта. Заявки пока никуда не отправляются.</div>
+<div class="draft">Черновик сайта. Цены — ориентир, не оферта. Заявки пока никуда не отправляются.</div>
 <nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#homes">Дома</a><a class="lk" href="#tech">Технология</a><a class="lk" href="#price">Цены</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#how">Как работаем</a><a class="cta" href="#quiz">Рассчитать дом</a></div></nav>
 
 <header class="hero"><div class="w">
@@ -191,11 +191,11 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 <p class="small" style="margin:-20px 0 12px">Тёплый контур, тыс. ₽ за м², «от»*</p>
 <div class="bars" id="bars"></div>
 <div class="stages">
-<div>Коробка<b>35–40</b>тыс. ₽/м² у монолитчиков рынка</div>
-<div>Тёплый контур<b>65–85</b>тыс. ₽/м² у монолитчиков рынка</div>
-<div>С отделкой<b>66–96</b>тыс. ₽/м² у монолитчиков рынка</div>
+<div>Коробка<b>35–40</b>тыс. ₽/м²</div>
+<div>Тёплый контур<b>65–85</b>тыс. ₽/м²</div>
+<div>С отделкой<b>66–96</b>тыс. ₽/м²</div>
 </div>
-<p class="small">Это цены рынка для ориентира. Нашу цену даёт смета по вашему проекту и участку.</p>
+<p class="small">Это ориентир. Точную цену даёт смета по вашему проекту и участку.</p>
 <p class="small" style="font-size:12px;margin-top:20px">* Каркас, газобетон, брус, кирпич — средние цены «Технониколь» по данным РБК от 14 марта 2026. Монолит и стадии стройки — цены строительных компаний с их сайтов на 21.12.2026.</p>
 </div></section>
 
@@ -220,7 +220,7 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 
 <section id="quiz"><div class="w">
 <h2>Рассчитайте ориентир цены</h2>
-<p class="lead">Пять вопросов. В конце — диапазон по ценам рынка и форма, чтобы получить смету.</p>
+<p class="lead">Пять вопросов. В конце — ориентир цены и форма, чтобы получить смету.</p>
 <div class="qbox"><div class="prog"><i id="pg"></i></div><div id="q"></div></div>
 </div></section>
 
@@ -273,7 +273,7 @@ box.innerHTML=`<h3>${q.t}</h3><div class="opts">${q.o.map(([v,l])=>`<label class
 box.querySelectorAll('input').forEach(e=>e.onchange=()=>{a[q.id]=e.value;i++;draw()});
 const b=document.getElementById('back');if(b)b.onclick=()=>{i--;draw()};return}
 const ar=+a.area,[lo,hi]=R[a.st];
-box.innerHTML=`<div class="res"><h3>Ориентир по рынку</h3><b>${fmt(ar*lo)} – ${fmt(ar*hi)}</b><p class="small" style="color:#b5b4b0">Около ${ar} м² × ${lo}–${hi} тыс. ₽/м² — цены других монолитных компаний на 21.12.2026. Наша цена — по смете.</p></div>
+box.innerHTML=`<div class="res"><h3>Ориентир цены</h3><b>${fmt(ar*lo)} – ${fmt(ar*hi)}</b><p class="small" style="color:#b5b4b0">Около ${ar} м² × ${lo}–${hi} тыс. ₽/м². Точная цена — по смете.</p></div>
 <form id="f"><input type="text" id="nm" placeholder="Имя" autocomplete="given-name"><input type="tel" id="ph" placeholder="Телефон или ник в Telegram" required>
 <label class="chk"><input type="checkbox" id="ok" required><span>Даю согласие на обработку персональных данных (отдельный документ согласия появится перед запуском)</span></label>
 <button class="btn" type="submit">Получить смету</button></form><div id="done"></div>
