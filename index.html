@@ -235,7 +235,7 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 
 <script>
 {
-const bars=[['Каркас',55],['Газобетон',63],['Брус',63],['Монолит, Sockel',65,1],['Кирпич',80],['Монолит, Профдом',85,1]];
+const bars=[['Каркас',55],['Газобетон',63],['Брус',63],['Монолит',65,1],['Кирпич',80]];
 document.getElementById('bars').innerHTML=bars.map(([n,v,m])=>`<div class="bar${m?' me':''}"><span>${n}</span><i style="width:${v/90*100}%"></i><span>${v}</span></div>`).join('');
 
 const hg=[['gen_hill','Одноэтажный дом на склоне — визуализация'],['gen_winter','Дом зимой — визуализация'],['gen_int','Гостиная с бетонными стенами — визуализация']];
