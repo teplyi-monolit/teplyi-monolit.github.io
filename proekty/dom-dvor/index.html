@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Дом-двор — проект | Тёплый монолит</title>
+<meta name="description" content="Проект одноэтажного бетонного дома «Дом-двор»: 197,4 м², две спальни, закрытый сад внутри, навес на две машины. 3D-модель, фото комнат, план.">
+<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#141414,#efeeea);--con:light-dark(#d8d8d4,#2c2c2a);--mut:light-dark(#55554f,#b5b4ad);--y:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}.in{max-width:1240px;margin:auto}.con{background:var(--con)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:500;margin:0 0 14px;text-wrap:balance}h2{font-size:clamp(24px,3vw,34px);line-height:1.1;font-weight:500;margin:0 0 18px}h3{font-size:22px;line-height:1.2;font-weight:500;margin:0 0 2px}
+p{max-width:70ch;margin:0 0 12px}a{color:inherit;text-underline-offset:3px}img{max-width:100%;width:100%;height:auto;display:block}
+.s{font-size:14px;color:var(--mut)}.k{display:flex;flex-wrap:wrap;gap:18px 48px;margin-top:22px}.k b{display:block;font-size:clamp(28px,4vw,44px);font-weight:500;line-height:1.1}.k span{font-size:14px;color:var(--mut)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}button:focus-visible,canvas:focus-visible{outline:3px solid #1f7ae0;outline-offset:2px}
+.zoom{display:block;width:100%;cursor:zoom-in}
+.g{display:grid;gap:32px 24px;grid-template-columns:repeat(2,minmax(0,1fr))}.w{grid-column:1/-1}.r p{margin:6px 0 8px}.r .zoom{margin-bottom:12px}
+.r button.go{text-decoration:underline;text-underline-offset:3px;min-height:44px}
+#v{position:relative;height:min(72vh,720px);background:#dfe7ec;color:#141414;overflow:hidden}#v canvas{display:block;touch-action:none;cursor:grab}#v canvas:active{cursor:grabbing}
+#zb{position:absolute;right:12px;bottom:12px;display:grid;gap:6px}#zb[hidden]{display:none}#zb button{width:48px;height:48px;background:#fff;font-size:24px;text-align:center}
+#on{position:absolute;inset:0;width:100%;height:100%;background:center/cover url(img/axon.jpg?v=6);display:grid;place-items:center}#on b{background:var(--y);color:#141414;padding:14px 26px;font-size:18px;font-weight:700}
+.t{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.t button{min-height:44px;padding:0 16px;background:var(--bg);color:var(--ink)}.t button[aria-pressed=true]{background:var(--y);color:#141414}
+.pl{background:#fff;padding:8px}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#111;color:#fff}dialog::backdrop{background:#111}
+#z{position:absolute;inset:0;overflow:auto;display:grid}#z img{margin:auto;width:auto;max-width:100vw;max-height:100dvh;cursor:zoom-in}#z.big img{max-width:none;max-height:none;width:max(180vw,1672px);cursor:zoom-out}#z img[src$=png]{background:#fff}
+.c{position:absolute;z-index:2;background:#111c;color:#fff;min-width:48px;height:48px;text-align:center;font-size:22px}#x{top:12px;right:12px}#a{left:12px;top:50%}#b{right:12px;top:50%}#cap{left:12px;top:12px;font-size:15px;line-height:48px;padding:0 14px;max-width:calc(100vw - 90px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ul{margin:8px 0 22px;padding-left:20px;max-width:70ch}li{margin-bottom:8px}
+@media(max-width:700px){.g{grid-template-columns:minmax(0,1fr);gap:36px}#v{height:62dvh;margin-inline:-16px}.t{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px}.t button{flex:none}.hero{height:58vw;object-fit:cover}.k{gap:16px 32px}.pl{margin-inline:-16px;padding:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:#1d1e20;color:#ecebe8}.top .in{display:flex;align-items:center;gap:16px;height:56px;padding-inline:max(5vw,16px);max-width:none}.top a{text-decoration:none}.top .br{font:500 20px Oswald,Arial,sans-serif;margin-right:auto;white-space:nowrap}.top .bk{font-size:15px;opacity:.85}.top .bk:hover{opacity:1}.cta{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:#a8693a;color:#fff;font-weight:700;text-decoration:none;border-radius:4px}.top a:focus-visible,.cta:focus-visible{outline:3px solid #ffe600;outline-offset:2px}
+.fin{background:#1d1e20;color:#ecebe8}.fin p{color:#c9c8c2}
+@media(max-width:560px){.top .bk{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><div class="in"><a class="br" href="/">Тёплый монолит</a><a class="bk" href="/#proekty">← Все проекты</a><a class="cta" href="/#quiz">Рассчитать дом</a></div></header>
+<button class="zoom" data-i="0"><img class="hero" src="img/ext.jpg?v=6" alt="Дом-двор, вид сверху с юго-запада"></button>
+<div class="band"><div class="in"><h1>Дом-двор</h1><p>Все комнаты стоят кольцом вокруг закрытого сада. С улицы дом сдержанный, свет идёт из сада и с юга. Один этаж, две спальни, вместо гаража навес на две машины у главного входа.</p>
+<div class="k"><div><b>197,4 м²</b><span>сумма комнат</span></div><div><b>17 × 16 м</b><span>габарит</span></div><div><b>76,8 м²</b><span>гостиная, столовая, кухня</span></div><div><b>2</b><span>спальни, у каждой своя ванная</span></div></div></div></div>
+<div class="band con"><div class="in"><h2>Пройдите по дому</h2>
+<div id="v"><button id="on"><b>Открыть 3D</b></button><div id="zb" hidden><button data-z=".85" aria-label="Ближе">+</button><button data-z="1.18" aria-label="Дальше">−</button></div></div>
+<div class="t" id="t"></div>
+<p class="s" style="margin-top:12px" id="hint">Снаружи: тяните, чтобы повернуть дом. Внутри: тяните, чтобы осмотреться, нажмите на пол, чтобы подойти. Через открытые двери можно пройти весь дом.</p></div></div>
+<div class="band"><div class="in"><h2>Главный вход и машины</h2>
+<p>Главный вход с северной стороны, под козырьком: дверь ведёт в тамбур, из него в галерею вдоль двух сторон сада. Навес на две машины стоит сбоку от входа, вдоль глухой стены. От машины до двери идёт сплошная крыша.</p>
+<div class="g" id="park"></div>
+<div class="g" style="margin-top:28px"><button class="zoom" data-site><img loading="lazy" src="img/site.png?v=6" width="1510" height="2320" alt="Схема участка: улица, въезд, навес на две машины, вход, дом и сад"></button><div>
+<h3>Почему навес именно здесь</h3><ul><li>За этой стеной ванная хозяев и гардероб, окон в ней нет. Навес не отнимает свет ни у одной комнаты.</li><li>Терраса и гостиная выходят на юг, спальни на запад и восток. Машин из них не видно.</li><li>Перед навесом 6 м до улицы: там, уже за воротами, встаёт гость. Машина 1 при этом выезжает свободно, машине 2 гость перекрывает выезд.</li><li>Пешеходы идут отдельно, от калитки по своей дорожке с подсветкой.</li><li>Это открытый навес, а не гараж. Можно ли закрыть его стенами, решает отдельный проект.</li><li>Минус: северный скат крыши наклонён к навесу. Нужны снегозадержатели и жёлоб, а крышу навеса считают с запасом на снег.</li></ul>
+<h3>Размеры</h3><ul><li>Навес 6,6 × 6,6 м, высота под ним 2,6 м. На машину приходится больше 3 м ширины. Минимум одного места 5,3 × 2,5 м: п. 6.2.15 <a href="https://tiflocentre.ru/documents/sp_113.13330.2023.php">СП 113.13330.2023</a>.</li><li>Место для машины на участке дома нормы требуют: открытая стоянка или гараж, п. 5.6 <a href="https://meganorm.ru/Data2/1/4293748/4293748498.htm">СП 55.13330.2016</a>.</li><li>От построек до линии улицы нужно 5 м, на схеме 6 м. От дома до соседей 3 м, на схеме по 4,0 м: пп. 5.3.2 и 5.3.4 <a href="https://journal.tinkoff.ru/media/neighbor-too-close__svod-pravil.ktdn54fdjh00..pdf">СП 30-102-99</a>.</li></ul>
+<p class="s">Участок 25 × 40 м взят для примера, по ширине дому с отступами нужно от 23 м. Местные правила застройки могут требовать больше, их проверяют по адресу. Если улица с другой стороны, въезд переставляем. Место для навеса выбрано ради удобства, нормы его не диктуют.</p></div></div></div></div>
+<div class="band con"><div class="in"><h2>Комната за комнатой</h2><div class="g" id="rooms"></div></div></div>
+<div class="band"><div class="in"><h2>План</h2><button class="zoom pl" data-plan><img src="img/plan.png?v=6" alt="План дома с площадями и мебелью"></button><p class="s" style="margin-top:8px">Размеры в метрах, север сверху. Нажмите, чтобы увеличить.</p></div></div>
+<div class="band con"><div class="in"><h2>Дом снаружи</h2><div class="g" id="out"></div></div></div>
+<div class="band"><div class="in"><h2>Что важно знать</h2>
+<p><b>Минусы планировки.</b> Двор закрыт со всех сторон, вода и снег сами из него не уйдут. Нужны обогреваемый водосток, запасной слив и место, куда убирать снег. Это закладывают в смету сразу.</p>
+<p><b>Отделка из самого бетона.</b> Стены, пол, камин, столешницы, ванна и душ остаются бетонными, поверх нет ни плитки, ни ламината. Розетки, трубы и проводку закладывают до заливки, перенести их потом трудно. Бетонные столешницы пятнаются: пролитое вытирают сразу, <a href="https://www.thisoldhouse.com/countertops/all-about-concrete-countertops" target="_blank" rel="noopener">пропитку обновляют раз в год, воск наносят примерно раз в месяц</a>. На бетоне возможны трещины, швы в полу для того и нужны.</p>
+<p><b>Душ и ванная.</b> Пол делают с уклоном к трапу: для бетона нормы дают 1–2 %. Под бетоном нужна гидроизоляция, на стены её заводят не меньше чем на 20 см, а под струёй на всю высоту: пп. 4.5 и 7.2 <a href="https://files.stroyinf.ru/Data2/1/4293811/4293811498.htm" target="_blank" rel="noopener">СП 29.13330.2011</a>. Уклон, трап и вытяжку рисует проект, в 3D их нет.</p>
+<p><b>Камин.</b> Бетон снаружи, внутри готовая топка или жаростойкая футеровка. Вокруг камина потолок сделан негорючим на полметра: от дыма до дерева нормы требуют 500 мм (приложение Б <a href="https://meganorm.ru/Data2/1/4293785/4293785054.htm" target="_blank" rel="noopener">СП 7.13130.2013</a>). Труба должна быть не ниже 5 м от топки, п. 5.10. К топке нужен отдельный приток воздуха.</p>
+<p><b>Тепло.</b> Утеплитель спрятан внутри стены, между двумя слоями бетона. Места, где бетон проходит изнутри наружу, прерывают утеплителем, иначе там будет холодно и сыро. Толщину слоёв даёт расчёт под ваш регион.</p>
+<p><b>Что здесь условное.</b> Это эскиз. Комнаты, окна, двери и мебель стоят по координатам плана. Часть кадров пока взята прямо из 3D-модели. Остальные нейросеть довела до вида фотографии: лес, блики, оттенки дерева и мелкие предметы на них условные. Размеры смотрите по плану и в 3D. Двери в 3D сняты, чтобы можно было ходить.</p>
+<p><b>Чего ещё нет.</b> Расчёта конструкций, фундамента, тепла, снега и инженерии, а также проверки плана архитектором. Всё это нужно сделать под конкретный участок до начала стройки.</p></div></div>
+<div class="band fin"><div class="in"><h2>Хотите такой дом?</h2><p>Ответьте на 5 вопросов, и мы пришлём ориентир цены для вашего участка.</p><a class="cta" href="/#quiz">Рассчитать дом</a> <a class="cta" style="background:transparent;border:1px solid #ecebe8;margin-left:8px" href="/#proekty">Другие проекты</a></div></div>
+<dialog id="d" aria-label="Просмотр картинки"><div id="z"></div><div class="c" id="cap"></div><button class="c" id="x" aria-label="Закрыть">×</button><button class="c" id="a" aria-label="Предыдущая">‹</button><button class="c" id="b" aria-label="Следующая">›</button></dialog>
+<script>{
+// p: где стоит камера, t: куда смотрит (метры плана)
+const ROOMS=[
+{n:"Гостиная",m:"76,8 м² вместе со столовой и кухней, 16,0 × 4,8 м",x:"Стекло с двух сторон: на юг к террасе и на север во внутренний сад. Потолок поднимается к саду от 3 почти до 4 м. Пол из гладкого бетона, камин и лавка у него отлиты вместе со стеной.",f:["pech", "int"],w:0,p:[1.0, 1.1],t:[6, 4.6]},
+{n:"Кухня",m:"часть общей комнаты, рядом выход в галерею",x:"Бетонный остров с мойкой и тремя местами, бетонная столешница с плитой, деревянные фасады. Окно смотрит на юг.",f:["kuhnya"],w:0,p:[11.2, 1.0],t:[15.4, 4.4]},
+{n:"Галерея",m:"15,6 м², ширина 1,2–1,4 м",x:"Огибает сад с двух сторон и связывает части дома. Одна стена стеклянная, поэтому здесь светло.",f:["galereya"],w:0,p:[11.9, 6.0],t:[11.2, 12]},
+{n:"Спальня хозяев",m:"20,8 м², 5,2 × 4,0 м",x:"Подиум кровати и тумбы из бетона, окно до пола на запад. Напротив кровати комод и кресло.",f:["spalnya", "spalnya-okno"],w:0,p:[5.2, 6.0],t:[1.8, 9.2]},
+{n:"Гардеробная хозяев",m:"12,5 м², 5,2 × 2,4 м",x:"Проход из галереи в спальню и ванную. По одной стене бетонный стеллаж, по другой закрытый шкаф, есть своё окно.",f:["garderob"],w:0,p:[5.2, 10.7],t:[1, 10.7]},
+{n:"Ванная хозяев",m:"11,2 м², 3,5 × 3,2 м",x:"Ванна из бетона, две раковины на общей бетонной столешнице, окно на высоте 1,2 м.",f:["vannaya"],w:0,p:[3.0, 12.7],t:[1.3, 15.3]},
+{n:"Спальня 2",m:"16,3 м², 3,7 × 4,4 м",x:"Большое окно на восток, шкаф, кресло. Ванная своя, вход прямо из комнаты.",f:["spalnya2"],w:0,p:[13.3, 11.6],t:[15.7, 8.2]},
+{n:"Ванная 2",m:"7,7 м², 2,4 × 3,2 м",x:"Душ на бетонном полу со стеклянной стенкой, бетонная раковина, окно на восток.",f:["vannaya2"],w:0,p:[14.6, 12.7],t:[16.0, 15.3]},
+{n:"Тамбур",m:"7,0 м², 2,2 × 3,2 м",x:"Стеклянная дверь, скамья, крючки и зеркало. Отсюда отдельная дверь в гардероб.",f:["tambur"],w:0,p:[7.5, 12.7],t:[8.7, 15.4]},
+{n:"Гардероб у входа",m:"8,3 м², 2,6 × 3,2 м",x:"Верхнюю одежду и обувь хранят здесь, тамбур остаётся свободным.",f:["shkaf"],w:0,p:[6.2, 13.4],t:[4.5, 15.2]},
+{n:"Гостевой санузел",m:"5,1 м², 1,6 × 3,2 м",x:"Вход из галереи. Кроме унитаза и раковины есть душ и окно.",f:["sanuzel"],w:0,p:[10.2, 12.8],t:[9.9, 15.3]},
+{n:"Техническая",m:"8,6 м², 2,7 × 3,2 м",x:"Котёл, бак, стиральная и сушильная машины под общей столешницей.",f:["teh"],w:0,p:[12.0, 12.7],t:[13.0, 15.4]},
+{n:"Кладовая",m:"7,4 м², 3,7 × 2,0 м",x:"Бетонные полки по двум стенам, до кухни несколько шагов по галерее.",f:["kladovaya"],w:1,p:[13.2, 6.5],t:[16.4, 6.5]}];
+const OUT=[["terrasa", "Терраса с перголой вдоль гостиной"], ["dvorik", "Сад внутри дома"]],$=i=>document.getElementById(i);
+const PIC=[['ext.jpg','Вид сверху с юго-запада']];
+const add=(f,c)=>PIC.push([f,c])-1,shot=(f,c)=>`<button class="zoom" data-i="${add(f+'.jpg',c)}"><img loading="lazy" src="img/${f}.jpg?v=6" width="1672" height="941" alt="${c}"></button>`;
+$('rooms').innerHTML=ROOMS.map((r,i)=>`<article class="r${r.w||r.f.length>1?' w':''}">${r.f.length>1?`<div class="g" style="gap:24px">${r.f.map(f=>shot(f,r.n)).join('')}</div>`:shot(r.f[0],r.n)}<h3>${r.n}</h3><span class="s">${r.m}</span><p>${r.x}</p><button class="go" data-r="${i}">Зайти в 3D</button></article>`).join('');
+document.querySelector('[data-plan]').dataset.i=add('plan.png','План');
+const fig=o=>`<figure class="${o[2]?'w':''}" style="margin:0">${shot(o[0],o[1])}<figcaption class="s" style="padding-top:8px">${o[1]}</figcaption></figure>`;
+$('park').innerHTML=[['ulica','Со стороны улицы: калитка, въезд, навес и вход',1],['vhod','Дорожка от калитки к главному входу'],['parkovka','От машины к двери под одной крышей']].map(fig).join('');$('out').innerHTML=OUT.map(fig).join('');
+document.querySelector('[data-site]').dataset.i=add('site.png','Схема участка');
+// просмотр картинок
+let cur=0;const d=$('d'),z=$('z');
+const show=i=>{cur=(i+PIC.length)%PIC.length;z.className='';z.innerHTML=`<img src="img/${PIC[cur][0]}?v=6" alt="${PIC[cur][1]}">`;$('cap').textContent=PIC[cur][1]};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){show(+b.dataset.i);d.showModal()}});
+z.onclick=e=>{const g=e.target.tagName==='IMG';if(!g)return d.close();const b=e.target.getBoundingClientRect(),fx=(e.clientX-b.left)/b.width,fy=(e.clientY-b.top)/b.height;z.classList.toggle('big');z.scrollTo(fx*z.scrollWidth-innerWidth/2,fy*z.scrollHeight-innerHeight/2)};
+$('x').onclick=()=>d.close();$('a').onclick=()=>show(cur-1);$('b').onclick=()=>show(cur+1);
+d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+// 3D
+const T=[['Снаружи',v=>v.outside(true)],['Вход и машины',v=>v.outside(true,1)],['Без крыши',v=>v.outside(false)],...ROOMS.map(r=>[r.n,v=>v.room(r.p,r.t)])];
+$('t').innerHTML=T.map((t,i)=>`<button data-t="${i}" aria-pressed="false">${t[0]}</button>`).join('');
+let V;const open=()=>V??=(async()=>{const b=$('on');b.firstChild.textContent='Загружаю дом…';try{const m=await import('./viewer.js?v=6'),v=await m.start($('v'),{"c": [8.5, -8], "s": [7, -18], "sy": 2.75, "tree": [8.45, 8.1, 5, 1]});b.remove();$('zb').hidden=false;return v}catch(e){console.error(e);b.firstChild.textContent='3D не открылось. Нажмите ещё раз';V=null;throw e}})();
+const pick=async i=>{try{const v=await open();T[i][1](v);document.querySelectorAll('[data-t]').forEach(b=>{const o=b.dataset.t==i;b.setAttribute('aria-pressed',o);if(o){const t=$('t');t.scrollTo({left:b.offsetLeft-t.offsetLeft-40})}})}catch{}};
+$('zb').onclick=async e=>{const k=e.target.dataset.z;if(k)(await V).zoom(+k)};
+$('on').onclick=()=>pick(0);$('t').onclick=e=>{const b=e.target.closest('[data-t]');if(b)pick(+b.dataset.t)};
+$('rooms').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b){$('v').scrollIntoView({block:'center'});pick(+b.dataset.r+3)}});
+}</script></body></html>
