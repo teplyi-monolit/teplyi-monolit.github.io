@@ -22,7 +22,7 @@ function material(n){
   return m;
 }
 export async function start(box,ui){
-  const res=await fetch('model.json?v=3');if(!res.ok)throw new Error('model '+res.status);
+  const res=await fetch('model.json?v=4');if(!res.ok)throw new Error('model '+res.status);
   const data=await res.json();
   const R=new T.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=1.05;
   box.append(R.domElement);

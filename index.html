@@ -142,6 +142,7 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 .pf{margin:22px 0 0}.pf img{display:block;width:100%;height:auto;max-height:600px;object-fit:cover;object-position:50% 100%}.pf figcaption{color:#a4a6aa;font-size:14px;margin-top:8px}
 .yr{margin:26px 0 30px}.yr>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center;margin-top:10px}.yr .t{display:flex;min-height:48px}.yr i{font-style:normal;font-size:15px;line-height:1.25;padding:6px 12px;display:flex;align-items:center}.yr .c{flex:1;background:#d0905c;color:#1d1e20}.yr .l{flex:1;background:#55585e;color:#fff}.yr .z{flex:0 0 66.667%;color:#d6d5d1;background:repeating-linear-gradient(135deg,#34363b 0 8px,#2a2c30 8px 16px)}.yr .ax{margin-top:4px}.ax span{position:relative;height:18px;color:#a4a6aa;font-size:13px}.ax u{text-decoration:none;position:absolute;left:0}.ax u:nth-child(2){left:33.3%;transform:translateX(-50%)}.ax u:nth-child(3){left:66.6%;transform:translateX(-50%)}.ax u:nth-child(4){left:auto;right:0}
 @media(max-width:600px){.yr>div{grid-template-columns:minmax(0,1fr);gap:4px}.yr .ax b{display:none}.yr i{font-size:14px;padding:6px 8px}}
+.way{display:grid;gap:18px;margin:24px 0 0}.way h3{margin:0 0 8px;font-size:20px}.way ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}.way li{flex:1 1 auto;padding:12px 14px;background:#e4e2db;color:#1d1e20;border-radius:4px;font-size:15px}.way .our li{background:#8f5a31;color:#fff;font-weight:600}
 .vs{margin-top:16px;max-width:1000px}.vr{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #3a3c41}
 .vr span:last-child{color:#a4a6aa}.vh{border:0;padding:0 0 10px}.vh span{font:500 21px Oswald,sans-serif}.vh span:nth-child(2){color:#d0905c}
 @media(max-width:700px){.vh{display:none}.vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 16px;font-size:15px}.vr b{grid-column:1/-1}.vr span::before{content:attr(data-h);display:block;font-size:13px;color:#d0905c}.vr span:last-child::before{color:#a4a6aa}}
@@ -149,13 +150,13 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 </head>
 <body>
 <div class="draft">Сайт носит чисто информационный характер. Цены и сроки: ориентир, не оферта. Заявки пока никуда не отправляются.</div>
-<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#beton">Без отделки</a><a class="lk" href="#pol">Пол</a><a class="lk" href="#tech">Стена</a><a class="lk" href="#price">Цена</a><a class="lk" href="#srok">Срок</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#faq">Вопросы</a><a class="cta" href="#quiz">Рассчитать дом</a><details class="mm"><summary aria-label="Меню">☰</summary><div><a href="#proekty">Проекты</a><a href="#beton">Без отделки</a><a href="#pol">Пол</a><a href="#tech">Стена</a><a href="#price">Цена</a><a href="#srok">Срок</a><a href="#team">Опыт</a><a href="#faq">Вопросы</a></div></details></div></nav>
+<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#beton">Отделка</a><a class="lk" href="#pol">Пол</a><a class="lk" href="#tech">Стена</a><a class="lk" href="#price">Цена</a><a class="lk" href="#srok">Срок</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#faq">Вопросы</a><a class="cta" href="#quiz">Рассчитать дом</a><details class="mm"><summary aria-label="Меню">☰</summary><div><a href="#proekty">Проекты</a><a href="#beton">Отделка</a><a href="#pol">Пол</a><a href="#tech">Стена</a><a href="#price">Цена</a><a href="#srok">Срок</a><a href="#team">Опыт</a><a href="#faq">Вопросы</a></div></details></div></nav>
 <script>{const m=document.querySelector(".mm");m.addEventListener("click",e=>{if(e.target.closest("a"))m.open=false});document.addEventListener("click",e=>{if(!m.contains(e.target))m.open=false})}</script>
 
 <header class="hero"><div class="w">
 <div>
 <h1>Стильный тёплый дом из бетона уже с внутренней и внешней отделкой</h1>
-<p>Фасад, стены и полы сразу чистовые. Строим частные дома по России.</p>
+<p>Когда дом построен, он уже готов снаружи и внутри: фасад, стены и пол из гладкого бетона. Строим частные дома по России.</p>
 <div class="facts"><div><b>3 слоя</b>бетон — утеплитель — бетон</div><div><b>15 лет</b>строим из бетона</div><div><b>5 вопросов</b>до ориентира цены</div></div>
 <a class="btn" href="#quiz">Рассчитать стоимость</a>
 </div>
@@ -179,10 +180,15 @@ z.addEventListener('click',e=>{if(e.target.tagName!=='IMG')return d.close();cons
 d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 <section id="beton" class="alt"><div class="w">
 <h2>Залили, затёрли, готово</h2>
-<p class="lead">Бетон здесь и стена, и отделка. Гладкая поверхность остаётся открытой внутри и снаружи: штукатурка и обои не нужны.</p>
+<p class="lead">Отделка здесь и есть сама конструкция. Построили дом, и он уже готов снаружи и внутри: штукатурка, обои и облицовка не нужны.</p>
+<div class="way">
+<div><h3>Обычный дом</h3><ol><li>Коробка</li><li>Фасад</li><li>Штукатурка</li><li>Стяжка</li><li>Плитка</li><li>Ламинат</li><li>Обои</li></ol></div>
+<div class="our"><h3>Наш дом</h3><ol><li>Залили бетон</li><li>Обработали поверхность</li><li>Готово снаружи и внутри</li></ol></div>
+</div>
+<p class="small" style="margin:12px 0 32px">Остаётся поставить двери, сантехнику и мебель.</p>
 <div class="tri">
-<figure class="ph"><img src="img/dom/fasad.jpg" width="1400" height="788" loading="lazy" alt="Вход в бетонный дом: гладкий фасад без облицовки и навес для машин"><figcaption><h3>Фасад</h3><p>Наружный бетон остаётся открытым. Облицовка не нужна.</p></figcaption></figure>
-<figure class="ph"><img src="img/dom/stena.jpg" width="1400" height="788" loading="lazy" alt="Спальня с гладкой бетонной стеной и окном до пола"><figcaption><h3>Стены</h3><p>Гладкий бетон, который не горит. Оставьте серым или покрасьте в любой цвет.</p></figcaption></figure>
+<figure class="ph"><img src="img/dom/fasad2.jpg" width="1400" height="788" loading="lazy" alt="Вход в дом «Два корпуса»: гладкий бетонный фасад и навес для машин"><figcaption><h3>Фасад</h3><p>Наружный слой стены сразу служит фасадом. Облицовка не нужна.</p></figcaption></figure>
+<figure class="ph"><img src="img/dom/stena2.jpg" width="1400" height="788" loading="lazy" alt="Спальня с гладкими бетонными стенами и деревянным потолком"><figcaption><h3>Стены</h3><p>Гладкий бетон, который не горит. Оставьте серым или покрасьте в любой цвет.</p></figcaption></figure>
 <figure class="ph"><img src="img/dom/pol2.jpg" width="1400" height="788" loading="lazy" alt="Гостиная с блестящим бетонным полом, камином и окнами до пола"><figcaption><h3>Полы</h3><p>Гладкий блестящий бетон вместо ламината и плитки. Затираем, шлифуем и закрываем пропиткой.</p></figcaption></figure>
 </div>
 </div></section>
@@ -208,7 +214,7 @@ d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 </div></section>
 
 <section id="tech"><div class="w">
-<h2>Тёплый дом без облицовки фасада</h2>
+<h2>Тёплая стена, где фасад уже готов</h2>
 <p class="lead">Три слоя: бетон, утеплитель, бетон. Утеплитель держит тепло, бетон с двух сторон закрывает и защищает его. В каждом слое бетона своя арматурная сетка. Наружный слой сразу служит фасадом. <b style="color:var(--ink)">Стены из бетона, который не горит.</b></p>
 <svg class="wallsvg" viewBox="0 0 1000 440" role="img" aria-label="Схема разреза стены: снаружи холод, бетон, утеплитель, бетон, внутри тепло">
 <defs>
@@ -318,7 +324,7 @@ d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 <p class="lead">Участок небольшой? Терраса поместится на плоской крыше, а двор останется под деревья, клумбы и мангал. Уклон для воды, гидроизоляцию, ограждение и вес людей с мебелью учитываем в проекте сразу.</p>
 <div class="two">
 <figure class="ph"><img src="img/dom/krysha.jpg" width="1400" height="788" loading="lazy" alt="Дом-двор сверху: плоская крыша и сад внутри дома"><figcaption><h3>Плоская крыша</h3><p>Дом-двор: такую крышу можно спроектировать под террасу.</p></figcaption></figure>
-<figure class="ph"><img src="img/dom/terrasa.jpg" width="1400" height="788" loading="lazy" alt="Терраса с деревянной перголой и столом у бетонного дома"><figcaption><h3>Двор</h3><p>Терраса у гостиной, деревья, клумбы и место для мангала.</p></figcaption></figure>
+<figure class="ph"><img src="img/dom/dvor2.jpg" width="1400" height="788" loading="lazy" alt="Двор с деревом и террасой между двумя корпусами бетонного дома"><figcaption><h3>Двор</h3><p>Терраса у гостиной, деревья, клумбы и место для мангала.</p></figcaption></figure>
 </div>
 </div></section>
 
