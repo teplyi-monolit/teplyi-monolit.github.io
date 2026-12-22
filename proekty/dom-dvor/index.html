@@ -25,21 +25,30 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-
 #z{position:absolute;inset:0;overflow:auto;display:grid}#z img{margin:auto;width:auto;max-width:100vw;max-height:100dvh;cursor:zoom-in}#z.big img{max-width:none;max-height:none;width:max(180vw,1672px);cursor:zoom-out}#z img[src$=png]{background:#fff}
 .c{position:absolute;z-index:2;background:#111c;color:#fff;min-width:48px;height:48px;text-align:center;font-size:22px}#x{top:12px;right:12px}#a{left:12px;top:50%}#b{right:12px;top:50%}#cap{left:12px;top:12px;font-size:15px;line-height:48px;padding:0 14px;max-width:calc(100vw - 90px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 ul{margin:8px 0 22px;padding-left:20px;max-width:70ch}li{margin-bottom:8px}
-@media(max-width:700px){.g{grid-template-columns:minmax(0,1fr);gap:36px}#v{height:62dvh;margin-inline:-16px}.t{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px}.t button{flex:none}.hero{height:58vw;object-fit:cover}.k{gap:16px 32px}.pl{margin-inline:-16px;padding:0}}
+@media(max-width:700px){.g{grid-template-columns:minmax(0,1fr);gap:36px}#v{height:62dvh;margin-inline:-16px}.t{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px}.t button{flex:none}.k{gap:16px 32px}.pl{margin-inline:-16px;padding:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .top{position:sticky;top:0;z-index:5;background:#1d1e20;color:#ecebe8}.top .in{display:flex;align-items:center;gap:16px;height:56px;padding-inline:max(5vw,16px);max-width:none}.top a{text-decoration:none}.top .br{font:500 20px Oswald,Arial,sans-serif;margin-right:auto;white-space:nowrap}.top .bk{font-size:15px;opacity:.85}.top .bk:hover{opacity:1}.cta{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:#a8693a;color:#fff;font-weight:700;text-decoration:none;border-radius:4px}.top a:focus-visible,.cta:focus-visible{outline:3px solid #ffe600;outline-offset:2px}
 .fin{background:#1d1e20;color:#ecebe8}.fin p{color:#c9c8c2}
 @media(max-width:560px){.top .bk{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{position:relative;overflow:hidden;overflow:clip;background:linear-gradient(#b3caf1 50%,#4f5725 62%);color:#1d1e20;text-align:center}.hero .ht{position:relative;z-index:2;padding:14px max(5vw,16px) 0;pointer-events:none}
+.hero h1{font:600 clamp(36px,3.8vw,72px)/1.06 Oswald,"Hanken Grotesk",Arial,sans-serif;margin:0 auto;max-width:19em}.hero .ht p{font-size:clamp(17px,1.25vw,21px);line-height:1.4;max-width:none;margin:6px auto 0;text-wrap:balance}
+.hero .zoom{margin-top:-8.6vw}.hero .pic{width:100%;-webkit-mask:linear-gradient(transparent 6%,#000 21%);mask:linear-gradient(transparent 6%,#000 21%)}
+.kn .cta{white-space:nowrap;justify-content:center}.cta.gh{background:transparent;color:#1d1e20;border:1px solid #1d1e20}.facts{text-align:left;font-size:14px;line-height:1.3;color:#55554f}.facts b{font:500 21px/1.35 Oswald,Arial,sans-serif;color:#1d1e20;white-space:nowrap}
+@media(min-width:601px){.hero .pic{display:block}.hero .hb{background:#e2dbcd;padding:12px max(5vw,16px)}.bar1{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px}.facts{display:flex;gap:36px}.facts b{display:block;font-size:25px;line-height:1.2}.kn{display:flex;gap:12px}}
+@media(min-width:1000px){/*gazon*/.hero .pic{-webkit-mask:linear-gradient(transparent 0,#000 15%,#000 93%,transparent);mask:linear-gradient(transparent 0,#000 15%,#000 93%,transparent)}.hero .hb{background:none;height:146px;margin-top:calc(-1*min(146px,9.9vw));padding:0 max(5vw,16px) 20px;display:flex;flex-direction:column;justify-content:flex-end}.bar1{position:sticky;bottom:16px;width:100%;margin:0 auto;background:rgba(247,246,243,.95);border-radius:6px;padding:14px 22px;flex-wrap:nowrap}}
+@media(max-width:600px){.hero,.hero .ht{text-align:left}.hero .ht{padding-top:20px}.hero .ht p{margin-top:10px}.hero .zoom{width:165%;margin:-13vw 0 0 -30%}.hero .hb{margin-top:14px;padding:0 max(5vw,16px) 20px}.bar1{display:flex;flex-direction:column;gap:14px;background:rgba(247,246,243,.95);border-radius:6px;padding:16px}.facts,.kn{display:grid}.facts{gap:4px}.facts div{display:grid;grid-template-columns:112px auto;align-items:baseline}.kn{gap:10px}.kn .cta{padding:0 14px}}
 /*drugie*/.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.pc{display:flex;flex-direction:column;background:light-dark(#fff,#242423);border:1px solid light-dark(#d9d8d2,#3a3a37);border-radius:4px;overflow:hidden;text-decoration:none}
 .pc img{aspect-ratio:16/10;object-fit:cover;transition:transform .3s}.pc:hover img{transform:scale(1.03)}.pc .pi{overflow:hidden}.pc .pt{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}.pc h3{margin:0}.pc .pm{font-size:14px;color:var(--mut)}.pc .pd{font-size:15px}
 .pc .pl{background:none;padding:8px 0 0;margin:auto 0 0;font-weight:700;color:light-dark(#8a5228,#d0905c)}.pc:focus-visible{outline:3px solid #a8693a;outline-offset:3px}
 @media(max-width:900px){.pj{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header class="top"><div class="in"><a class="br" href="/">Тёплый монолит</a><a class="bk" href="/#proekty">← Все проекты</a><a class="cta" href="/#quiz">Рассчитать дом</a></div></header>
-<button class="zoom" data-i="0"><img class="hero" src="img/ext.jpg?v=18" alt="Дом-двор, вид сверху с юго-запада"></button>
-<div class="band"><div class="in"><h1>Дом-двор</h1><p>Все комнаты стоят кольцом вокруг закрытого сада. С улицы дом сдержанный, свет идёт из сада и с юга. Один этаж, две спальни, вместо гаража навес на две машины у главного входа.</p>
-<div class="k"><div><b>197,4 м²</b><span>сумма комнат</span></div><div><b>17 × 16 м</b><span>габарит</span></div><div><b>76,8 м²</b><span>гостиная, столовая, кухня</span></div><div><b>2</b><span>спальни, у каждой своя ванная</span></div></div></div></div>
+<header class="hero"><div class="ht"><h1>Дом-двор</h1><p>Все комнаты стоят кольцом вокруг закрытого сада. С улицы дом сдержанный, свет идёт из сада и с юга.</p></div>
+<button class="zoom" data-i="0"><img class="pic" src="img/hero.jpg?v=20" width="1912" height="1225" fetchpriority="high" alt="Дом-двор, вид сверху с юго-запада"></button>
+<div class="hb"><div class="bar1"><div class="facts"><div><b>197,4 м²</b>сумма комнат</div><div><b>76,8 м²</b>гостиная, столовая, кухня</div><div><b>2 спальни</b>у каждой своя ванная</div></div>
+<div class="kn"><button class="cta" id="go3d">Пройти по дому в 3D</button><a class="cta gh" href="/#quiz">Рассчитать дом</a></div></div></div></header>
+<div class="band"><div class="in"><p style="font-size:20px;margin:0">Один этаж, две спальни, вместо гаража навес на две машины у главного входа. Размер дома снаружи 17 × 16 м.</p></div></div>
 <div class="band con"><div class="in"><h2>Пройдите по дому</h2>
 <div id="v"><button id="on"><b>Открыть 3D</b></button><div id="zb" hidden><button data-z=".85" aria-label="Ближе">+</button><button data-z="1.18" aria-label="Дальше">−</button></div></div>
 <div class="t" id="t"></div>
@@ -107,6 +116,6 @@ $('t').innerHTML=T.map((t,i)=>`<button data-t="${i}" aria-pressed="false">${t[0]
 let V;const open=()=>V??=(async()=>{const b=$('on');b.firstChild.textContent='Загружаю дом…';try{const m=await import('./viewer.js?v=18'),v=await m.start($('v'),{"c": [8.5, -8], "s": [7, -18], "sy": 2.75, "tree": [8.45, 8.1, 5, 1]});b.remove();$('zb').hidden=false;return v}catch(e){console.error(e);b.firstChild.textContent='3D не открылось. Нажмите ещё раз';V=null;throw e}})();
 const pick=async i=>{try{const v=await open();T[i][1](v);document.querySelectorAll('[data-t]').forEach(b=>{const o=b.dataset.t==i;b.setAttribute('aria-pressed',o);if(o){const t=$('t');t.scrollTo({left:b.offsetLeft-t.offsetLeft-40})}})}catch{}};
 $('zb').onclick=async e=>{const k=e.target.dataset.z;if(k)(await V).zoom(+k)};
-$('on').onclick=()=>pick(0);$('t').onclick=e=>{const b=e.target.closest('[data-t]');if(b)pick(+b.dataset.t)};
+$('on').onclick=()=>pick(0);$('go3d').onclick=()=>{$('v').scrollIntoView({block:'center'});pick(0)};$('t').onclick=e=>{const b=e.target.closest('[data-t]');if(b)pick(+b.dataset.t)};
 $('rooms').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(b){$('v').scrollIntoView({block:'center'});pick(+b.dataset.r+3)}});
 }</script></body></html>
