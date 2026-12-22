@@ -24,7 +24,7 @@ nav .w{display:flex;gap:20px;align-items:center;height:60px}
 nav b{font-family:Oswald,sans-serif;font-weight:500;font-size:20px;margin-right:auto;white-space:nowrap}
 nav a{text-decoration:none;font-size:15px;opacity:.85}nav a:hover{opacity:1}
 nav .cta{background:var(--wood);opacity:1;padding:10px 16px;border-radius:4px;font-weight:600;white-space:nowrap}
-@media(max-width:820px){nav .lk{display:none}}
+@media(max-width:980px){nav .lk{display:none}}
 .hero{background:var(--dark);color:#ecebe8}
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
 .hero p{font-size:18px;color:#c9c8c4;max-width:34em}
@@ -130,7 +130,7 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 .mm{display:none;position:relative}nav details.mm{border:0;padding:0}
 .mm summary{list-style:none;width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:24px}.mm summary::-webkit-details-marker{display:none}
 .mm div{position:absolute;right:0;top:52px;background:var(--dark);border:1px solid #4a4c52;border-radius:4px;min-width:200px;padding:6px 0}.mm div a{display:block;padding:12px 18px;font-size:16px;opacity:1}
-@media(max-width:820px){.mm{display:block}}
+@media(max-width:980px){.mm{display:block}}
 @media(max-width:420px){nav .w{gap:8px}nav b{font-size:18px}nav .cta{font-size:14px;padding:10px;flex:none}nav .mm{flex:none}}
 #tech .pics{margin-top:16px}html:has(#pv[open]){overflow:hidden}
 @media(max-width:600px){.wallsvg .s,.wallsvg .n tspan{display:none}.wallsvg .n text{font-size:34px;transform:translateY(5px)}.wallsvg .n rect{height:36px;transform:translateY(-10px)}.wallsvg .b{font-size:36px}.wallsvg .t2{transform:translateY(16px)}}
@@ -139,14 +139,14 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 .days b{font:600 24px Oswald,sans-serif}.days i{display:block;height:20px;background:#d0905c;border-radius:2px}
 @media(max-width:600px){.days div{grid-template-columns:70px minmax(0,1fr) 116px;gap:10px;font-size:14px}.days b{font-size:19px}}
 #pol{background:var(--dark);color:#ecebe8}#pol h2{color:#d0905c}#pol .lead{color:#c9c8c4;margin-bottom:16px}#pol .small{color:#a4a6aa}
-.vs{margin-top:28px;max-width:1000px}.vr{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #3a3c41}
+.vs{margin-top:16px;max-width:1000px}.vr{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #3a3c41}
 .vr span:last-child{color:#a4a6aa}.vh{border:0;padding:0 0 10px}.vh span{font:500 21px Oswald,sans-serif}.vh span:nth-child(2){color:#d0905c}
 @media(max-width:700px){.vh{display:none}.vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 16px;font-size:15px}.vr b{grid-column:1/-1}.vr span::before{content:attr(data-h);display:block;font-size:13px;color:#d0905c}.vr span:last-child::before{color:#a4a6aa}}
 </style>
 </head>
 <body>
 <div class="draft">Сайт носит чисто информационный характер. Цены и сроки: ориентир, не оферта. Заявки пока никуда не отправляются.</div>
-<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#beton">Без отделки</a><a class="lk" href="#tech">Стена</a><a class="lk" href="#price">Цена</a><a class="lk" href="#srok">Срок</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#faq">Вопросы</a><a class="cta" href="#quiz">Рассчитать дом</a><details class="mm"><summary aria-label="Меню">☰</summary><div><a href="#proekty">Проекты</a><a href="#beton">Без отделки</a><a href="#tech">Стена</a><a href="#price">Цена</a><a href="#srok">Срок</a><a href="#team">Опыт</a><a href="#faq">Вопросы</a></div></details></div></nav>
+<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#beton">Без отделки</a><a class="lk" href="#pol">Пол</a><a class="lk" href="#tech">Стена</a><a class="lk" href="#price">Цена</a><a class="lk" href="#srok">Срок</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#faq">Вопросы</a><a class="cta" href="#quiz">Рассчитать дом</a><details class="mm"><summary aria-label="Меню">☰</summary><div><a href="#proekty">Проекты</a><a href="#beton">Без отделки</a><a href="#pol">Пол</a><a href="#tech">Стена</a><a href="#price">Цена</a><a href="#srok">Срок</a><a href="#team">Опыт</a><a href="#faq">Вопросы</a></div></details></div></nav>
 <script>{const m=document.querySelector(".mm");m.addEventListener("click",e=>{if(e.target.closest("a"))m.open=false});document.addEventListener("click",e=>{if(!m.contains(e.target))m.open=false})}</script>
 
 <header class="hero"><div class="w">
@@ -186,7 +186,8 @@ d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 <section id="pol"><div class="w">
 <h2>Пол как в торговом центре, только у вас дома</h2>
 <p class="lead">В магазинах, на складах и в паркингах свежий бетон затирают машиной с лопастями, её называют «вертолёт». Верхний слой уплотняется: пол становится ровнее, плотнее и меньше пылит. Его выбирают там, где большой поток людей и ездит техника.</p>
-<p class="lead">Дома идём дальше: когда бетон наберёт прочность, шлифуем его, пропитываем упрочняющим составом и полируем до блеска. Всё это делает наша бригада.</p>
+<p class="lead">Дома идём дальше: когда бетон наберёт прочность, шлифуем его, пропитываем упрочняющим составом и полируем до блеска. <b style="color:#ecebe8">Всё это наша бригада делает сама и в срок.</b></p>
+<h3 style="margin-top:32px;font-size:26px">Чем бетонный пол лучше ламината</h3>
 <div class="vs" role="table" aria-label="Бетонный пол и ламинат">
 <div class="vr vh" role="row"><b role="columnheader"></b><span role="columnheader">Бетонный пол</span><span role="columnheader">Ламинат</span></div>
 <div class="vr" role="row"><b role="rowheader">Что это</b><span role="cell" data-h="Бетонный пол">Верх самой плиты с упрочняющей пропиткой. Отдельного покрытия нет</span><span role="cell" data-h="Ламинат">Доски из прессованного волокна с тонким защитным слоем</span></div>
