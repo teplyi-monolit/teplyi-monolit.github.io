@@ -138,6 +138,10 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 .days{display:grid;gap:14px;max-width:820px;margin-bottom:40px}.days div{display:grid;grid-template-columns:90px minmax(0,1fr) 140px;gap:16px;align-items:center}
 .days b{font:600 24px Oswald,sans-serif}.days i{display:block;height:20px;background:#d0905c;border-radius:2px}
 @media(max-width:600px){.days div{grid-template-columns:70px minmax(0,1fr) 116px;gap:10px;font-size:14px}.days b{font-size:19px}}
+#pol{background:var(--dark);color:#ecebe8}#pol h2{color:#d0905c}#pol .lead{color:#c9c8c4;margin-bottom:16px}#pol .small{color:#a4a6aa}
+.vs{margin-top:28px;max-width:1000px}.vr{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #3a3c41}
+.vr span:last-child{color:#a4a6aa}.vh{border:0;padding:0 0 10px}.vh span{font:500 21px Oswald,sans-serif}.vh span:nth-child(2){color:#d0905c}
+@media(max-width:700px){.vh{display:none}.vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 16px;font-size:15px}.vr b{grid-column:1/-1}.vr span::before{content:attr(data-h);display:block;font-size:13px;color:#d0905c}.vr span:last-child::before{color:#a4a6aa}}
 </style>
 </head>
 <body>
@@ -179,6 +183,20 @@ d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 <figure class="ph"><img src="img/dom/pol.jpg" width="1400" height="788" loading="lazy" alt="Галерея с бетонным полом вдоль внутреннего сада"><figcaption><h3>Полы</h3><p>Гладкий блестящий бетон вместо ламината и плитки. Затираем, шлифуем и закрываем пропиткой.</p></figcaption></figure>
 </div>
 </div></section>
+<section id="pol"><div class="w">
+<h2>Пол как в торговом центре, только у вас дома</h2>
+<p class="lead">В магазинах, на складах и в паркингах свежий бетон затирают машиной с лопастями, её называют «вертолёт». Верхний слой уплотняется: пол становится ровнее, плотнее и меньше пылит. Его выбирают там, где большой поток людей и ездит техника.</p>
+<p class="lead">Дома идём дальше: когда бетон наберёт прочность, шлифуем его, пропитываем упрочняющим составом и полируем до блеска.</p>
+<div class="vs" role="table" aria-label="Бетонный пол и ламинат">
+<div class="vr vh" role="row"><b role="columnheader"></b><span role="columnheader">Бетонный пол</span><span role="columnheader">Ламинат</span></div>
+<div class="vr" role="row"><b role="rowheader">Что это</b><span role="cell" data-h="Бетонный пол">Верх самой плиты с упрочняющей пропиткой. Отдельного покрытия нет</span><span role="cell" data-h="Ламинат">Доски из прессованного волокна с тонким защитным слоем</span></div>
+<div class="vr" role="row"><b role="rowheader">Вода</b><span role="cell" data-h="Бетонный пол">Воды не боится, моется влажной уборкой</span><span role="cell" data-h="Ламинат">Под доски вода попасть не должна. Паровая швабра и моющий пылесос запрещены</span></div>
+<div class="vr" role="row"><b role="rowheader">Если истёрся</b><span role="cell" data-h="Бетонный пол">Можно отполировать заново, не снимая пол</span><span role="cell" data-h="Ламинат">Шлифовать нельзя, изношенные доски меняют</span></div>
+<div class="vr" role="row"><b role="rowheader">Сколько служит</b><span role="cell" data-h="Бетонный пол">Десятки лет, если обновлять защиту</span><span role="cell" data-h="Ламинат">Дома от 10 до 30 лет, зависит от класса</span></div>
+</div>
+<p class="small" style="margin-top:16px">Источники: <a href="https://prom-poly.by/blog/toppingovye-poly-tehnologiya-uprochneniya-i-osnovnye-sfery-primeneniya/">где делают такие полы</a>, <a href="https://www.thisoldhouse.com/flooring/polished-concrete">уход за полированным бетоном</a>, <a href="https://www.tarkett.ru/hub/articles/klass-iznosostoykosti-laminata/">сроки службы ламината</a>, <a href="https://media.tarkett-image.com/docs/MD_RU_Laminate.pdf">уход за ламинатом</a>.</p>
+</div></section>
+
 <section id="tech"><div class="w">
 <h2>Тёплый дом без облицовки фасада</h2>
 <p class="lead">Три слоя: бетон, утеплитель, бетон. Утеплитель держит тепло, бетон с двух сторон закрывает и защищает его. В каждом слое бетона своя арматурная сетка. Наружный слой сразу служит фасадом. <b style="color:var(--ink)">Стены из бетона, который не горит.</b></p>
@@ -373,6 +391,7 @@ g.tabIndex=0;g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if
 
 const faqs=[['Не холодно ли в бетонном доме?','Тепло держит сплошной слой утеплителя внутри стены. Его толщину считаем в проекте под ваш регион. Если нужен тёплый пол, закладываем его до заливки.'],
 ['Пылит ли бетонный пол?','Необработанный бетон может пылить. Поэтому пол шлифуем и закрываем пропиткой, она уменьшает пыление.'],
+['Не холодный и не скользкий ли бетонный пол?','Бетон твёрже и холоднее ламината, поэтому тёплый пол закладываем до заливки. Мокрый пол может скользить, как плитка: воду лучше сразу вытереть.'],
 ['Останутся ли пятна?','Воду и грязь вытирают шваброй. Вино и масло лучше убрать сразу: если оставить надолго, след может остаться даже на полу с пропиткой.'],
 ['Бывают ли трещины?','Тонкие трещины на бетоне возможны. Чтобы их было меньше, в проекте считают арматуру, а в полу делают швы.'],
 ['Где проводка и трубы?','Места розеток, света и сантехники определяем в проекте, до заливки. Потом перенести их сложнее, поэтому расстановку мебели обсуждаем заранее.'],
