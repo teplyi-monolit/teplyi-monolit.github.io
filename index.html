@@ -117,7 +117,7 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 </head>
 <body>
 <div class="draft">Черновик сайта. Цены — ориентир, не оферта. Заявки пока никуда не отправляются.</div>
-<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#homes">Дома</a><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#tech">Технология</a><a class="lk" href="#price">Цены</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#how">Как работаем</a><a class="cta" href="#quiz">Рассчитать дом</a></div></nav>
+<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#tech">Технология</a><a class="lk" href="#price">Цены</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#how">Как работаем</a><a class="cta" href="#quiz">Рассчитать дом</a></div></nav>
 
 <header class="hero"><div class="w">
 <div>
@@ -129,11 +129,6 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 <figure><a href="/proekty/dva-korpusa/"><img src="img/dva-hero.jpg" width="1400" height="788" alt="Одноэтажный дом «Два корпуса» из открытого бетона: два корпуса с двускатными крышами и двор с деревом"></a><figcaption>Проект «Два корпуса», визуализация. Такой дом ещё не построен.</figcaption></figure>
 </div></header>
 
-<section id="homes" class="alt"><div class="w">
-<h2>Дома в стиле хай-тек</h2>
-<p class="lead">Открытый бетон, дерево и большие окна. Ниже — визуализации будущих домов.</p>
-<div class="hg" id="hg"></div>
-</div></section>
 <section id="proekty"><div class="w">
 <h2>Проекты, возможные к реализации</h2>
 <p class="lead">Наши эскизные проекты одноэтажных бетонных домов. Нажмите на дом, чтобы посмотреть его подробно.</p>
@@ -268,8 +263,6 @@ d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 const bars=[['Каркас',55],['Газобетон',63],['Брус',63],['Монолит',65,1],['Кирпич',80]];
 document.getElementById('bars').innerHTML=bars.map(([n,v,m])=>`<div class="bar${m?' me':''}"><span>${n}</span><i style="width:${v/90*100}%"></i><span>${v}</span></div>`).join('');
 
-const hg=[['gen_hill','Одноэтажный дом на склоне — визуализация'],['gen_winter','Дом зимой — визуализация'],['gen_int','Гостиная с бетонными стенами — визуализация']];
-document.getElementById('hg').innerHTML=hg.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
 const gal=[['frame','Монолитный каркас'],['found','Фундамент'],['pour','Заливка бетона'],['cols','Колонны'],['rebar','Армирование'],['walls','Монолитные стены'],['beams','Балки и перекрытия'],['piles','Свайное основание']];
 const g=document.getElementById('gal');
 g.innerHTML=gal.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c} — наша работа</figcaption></figure>`).join('');
