@@ -32,7 +32,7 @@ ul{margin:8px 0 22px;padding-left:20px;max-width:70ch}li{margin-bottom:8px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="top"><div class="in"><a class="br" href="/">Тёплый монолит</a><a class="bk" href="/#proekty">← Все проекты</a><a class="cta" href="/#quiz">Рассчитать дом</a></div></header>
-<button class="zoom" data-i="0"><img class="hero" src="img/ext.jpg" alt="Дом «Два корпуса», вид с юга"></button>
+<button class="zoom" data-i="0"><img class="hero" src="img/ext2.jpg" alt="Дом «Два корпуса», вид с юга"></button>
 <div class="band"><div class="in"><h1>Дом «Два корпуса»</h1><p>Гостиная живёт в одном корпусе, спальни в другом. Между ними холл и двор с деревом, открытый на юг. Один этаж, две спальни, вместо гаража навес на две машины у главного входа.</p>
 <div class="k"><div><b>195,3 м²</b><span>сумма комнат</span></div><div><b>18,6 × 18,6 м</b><span>габарит</span></div><div><b>75,6 м²</b><span>гостиная, столовая, кухня</span></div><div><b>2</b><span>спальни, у каждой своя ванная</span></div></div></div></div>
 <div class="band con"><div class="in"><h2>Пройдите по дому</h2>
@@ -72,7 +72,7 @@ const ROOMS=[
 {n:'Кладовая',m:'9,0 м², 4,1 × 2,2 м',x:'Открытые полки по двум стенам. Вход из кухни.',f:['kladovaya'],p:[4.2,13.2],t:[1.2,14.6]},
 {n:'Техническая',m:'8,4 м², 2,7 × 3,1 м',x:'Котёл, бак и рабочая тумба под окном. Дверь открывается наружу, в тамбур.',f:['teh'],p:[12.9,15.3],t:[14.6,18.1]}];
 const OUT=[['dvorik','Двор между корпусами, вид с юга'],['ptica','Сверху, с юго-востока']],$=i=>document.getElementById(i);
-const PIC=[['ext.jpg','Вид с юга']];
+const PIC=[['ext2.jpg','Вид с юга']];
 const add=(f,c)=>PIC.push([f,c])-1,shot=(f,c)=>`<button class="zoom" data-i="${add(f+'.jpg',c)}"><img loading="lazy" src="img/${f}.jpg" width="1672" height="941" alt="${c}"></button>`;
 $('rooms').innerHTML=ROOMS.map((r,i)=>`<article class="r${r.w||r.f.length>1?' w':''}">${r.f.length>1?`<div class="g" style="gap:24px">${r.f.map(f=>shot(f,r.n)).join('')}</div>`:shot(r.f[0],r.n)}<h3>${r.n}</h3><span class="s">${r.m}</span><p>${r.x}</p><button class="go" data-r="${i}">Зайти в 3D</button></article>`).join('');
 document.querySelector('[data-plan]').dataset.i=add('plan.png','План');
@@ -89,7 +89,7 @@ d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='
 // 3D
 const T=[['Снаружи',v=>v.outside(true)],['Вход и машины',v=>v.outside(true,1)],['Без крыши',v=>v.outside(false)],...ROOMS.map(r=>[r.n,v=>v.room(r.p,r.t)])];
 $('t').innerHTML=T.map((t,i)=>`<button data-t="${i}" aria-pressed="false">${t[0]}</button>`).join('');
-let V;const open=()=>V??=(async()=>{const b=$('on');b.firstChild.textContent='Загружаю дом…';try{const m=await import('./viewer.js?v=2'),v=await m.start($('v'));b.remove();$('zb').hidden=false;return v}catch(e){console.error(e);b.firstChild.textContent='3D не открылось. Нажмите ещё раз';V=null;throw e}})();
+let V;const open=()=>V??=(async()=>{const b=$('on');b.firstChild.textContent='Загружаю дом…';try{const m=await import('./viewer.js?v=3'),v=await m.start($('v'));b.remove();$('zb').hidden=false;return v}catch(e){console.error(e);b.firstChild.textContent='3D не открылось. Нажмите ещё раз';V=null;throw e}})();
 const pick=async i=>{try{const v=await open();T[i][1](v);document.querySelectorAll('[data-t]').forEach(b=>{const o=b.dataset.t==i;b.setAttribute('aria-pressed',o);if(o){const t=$('t');t.scrollTo({left:b.offsetLeft-t.offsetLeft-40})}})}catch{}};
 $('zb').onclick=async e=>{const k=e.target.dataset.z;if(k)(await V).zoom(+k)};
 $('on').onclick=()=>pick(0);$('t').onclick=e=>{const b=e.target.closest('[data-t]');if(b)pick(+b.dataset.t)};
