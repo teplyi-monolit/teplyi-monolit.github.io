@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Закрытая страница</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1d1e20;color:#ecebe8;font:16px/1.5 system-ui,Arial,sans-serif;padding:16px;box-sizing:border-box}
+form{width:100%;max-width:360px;display:grid;gap:12px}
+h1{font-size:24px;margin:0;font-weight:600}
+input{font-size:16px;padding:12px;border-radius:6px;border:1px solid #555;background:#2a2b2e;color:inherit;min-height:48px}
+button{font:600 16px system-ui,Arial,sans-serif;min-height:48px;border:0;border-radius:6px;background:#a8693a;color:#fff;cursor:pointer}
+input:focus-visible,button:focus-visible{outline:3px solid #a8693a;outline-offset:2px}
+#m{min-height:1.5em;color:#e7b08a;font-size:14px;margin:0}
+</style></head><body>
+<form id="f"><h1>Страница закрыта</h1><label for="p">Пароль</label><input id="p" type="password" autocomplete="current-password" required><button id="b">Открыть</button><p id="m" role="status"></p></form>
+<script>{
+const S=Uint8Array.from(atob('3rBhP7rvzmblxuy0PzpEhQ=='),c=>c.charCodeAt(0)),IT=600000;
+const m=document.getElementById('m'),b=document.getElementById('b');
+const get=async n=>new Uint8Array(await (await fetch(n+'.bin',{cache:'no-store'})).arrayBuffer());
+const dec=async(k,u)=>new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:u.slice(0,12)},k,u.slice(12)));
+const b64=u=>{let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s)};
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;m.textContent='Проверяю пароль…';
+try{const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(document.getElementById('p').value),'PBKDF2',false,['deriveKey']);
+const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:S,iterations:IT,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+let d;try{d=JSON.parse(new TextDecoder().decode(await dec(k,await get(0))))}catch(_){m.textContent='Неверный пароль.';b.disabled=false;return}
+const ids=Object.keys(d.m);let done=0,h=d.html;
+await Promise.all(ids.map(async n=>{const u=await dec(k,await get(n));h=h.split('@@'+n+'@@').join('data:'+d.m[n]+';base64,'+b64(u));m.textContent='Загружаю картинки: '+(++done)+' из '+ids.length}));
+document.open();document.write(h);document.close();
+}catch(err){m.textContent='Не получилось открыть: '+err.message;b.disabled=false}});
+}</script></body></html>
