@@ -31,6 +31,10 @@ ul{margin:8px 0 22px;padding-left:20px;max-width:70ch}li{margin-bottom:8px}
 .fin{background:#1d1e20;color:#ecebe8}.fin p{color:#c9c8c2}
 @media(max-width:560px){.top .bk{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/*drugie*/.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.pc{display:flex;flex-direction:column;background:light-dark(#fff,#242423);border:1px solid light-dark(#d9d8d2,#3a3a37);border-radius:4px;overflow:hidden;text-decoration:none}
+.pc img{aspect-ratio:16/10;object-fit:cover;transition:transform .3s}.pc:hover img{transform:scale(1.03)}.pc .pi{overflow:hidden}.pc .pt{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}.pc h3{margin:0}.pc .pm{font-size:14px;color:var(--mut)}.pc .pd{font-size:15px}
+.pc .pl{background:none;padding:8px 0 0;margin:auto 0 0;font-weight:700;color:light-dark(#8a5228,#d0905c)}.pc:focus-visible{outline:3px solid #a8693a;outline-offset:3px}
+@media(max-width:900px){.pj{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header class="top"><div class="in"><a class="br" href="/">Тёплый монолит</a><a class="bk" href="/#proekty">← Все проекты</a><a class="cta" href="/#quiz">Рассчитать дом</a></div></header>
 <button class="zoom" data-i="0"><img class="hero" src="img/ext.jpg?v=18" alt="Дом-двор, вид сверху с юго-запада"></button>
@@ -58,7 +62,13 @@ ul{margin:8px 0 22px;padding-left:20px;max-width:70ch}li{margin-bottom:8px}
 <p><b>Тепло.</b> Утеплитель спрятан внутри стены, между двумя слоями бетона. Места, где бетон проходит изнутри наружу, прерывают утеплителем, иначе там будет холодно и сыро. Толщину слоёв даёт расчёт под ваш регион.</p>
 <p><b>Что здесь условное.</b> Это эскиз. Комнаты, окна, двери и мебель стоят по координатам плана. Затем нейросеть довела кадры до вида фотографии: лес, блики, оттенки дерева и мелкие предметы на них условные. Размеры смотрите по плану и в 3D. Двери в 3D сняты, чтобы можно было ходить.</p>
 <p><b>Чего ещё нет.</b> Расчёта конструкций, фундамента, тепла, снега и инженерии, а также проверки плана архитектором. Всё это нужно сделать под конкретный участок до начала стройки.</p></div></div>
-<div class="band fin"><div class="in"><h2>Хотите такой дом?</h2><p>Ответьте на 5 вопросов, и мы пришлём ориентир цены для вашего участка.</p><a class="cta" href="/#quiz">Рассчитать дом</a> <a class="cta" style="background:transparent;border:1px solid #ecebe8;margin-left:8px" href="/#proekty">Другие проекты</a></div></div>
+<div class="band fin"><div class="in"><h2>Хотите такой дом?</h2><p>Ответьте на 5 вопросов, и мы пришлём ориентир цены для вашего участка.</p><a class="cta" href="/#quiz">Рассчитать дом</a></div></div>
+<!--drugie--><div class="band" id="drugie"><div class="in"><h2>Другие проекты, возможные к реализации</h2>
+<div class="pj">
+<a class="pc" href="/proekty/dom-100/"><div class="pi"><img src="/proekty/img/dom100-3.jpg" width="1000" height="563" loading="lazy" alt="Дом на четырёх сотках вечером, вид сверху: терраса на крыше с лежаками, перголой и туями, стеклянная стена гостиной"></div><div class="pt"><h3>Дом на четырёх сотках</h3><span class="pm">100 м², 3 спальни</span><span class="pd">Без коридоров: из зала с кухней двери в детские, спальню и ванную. На крыше терраса за туями.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
+<a class="pc" href="/proekty/vertushka/"><div class="pi"><img src="/proekty/img/vert5.jpg" width="1000" height="563" loading="lazy" alt="Дом «Вертушка»: бетонный дом с высокой гостиной в центре и крыльями вокруг"></div><div class="pt"><h3>Вертушка</h3><span class="pm">191,4 м², 2 спальни</span><span class="pd">Высокая гостиная в центре, четыре крыла вокруг.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
+<a class="pc" href="/proekty/dva-korpusa/"><div class="pi"><img src="/proekty/img/dva3.jpg" width="1000" height="563" loading="lazy" alt="Дом «Два корпуса»: два бетонных корпуса с двускатными крышами и двор с деревом между ними"></div><div class="pt"><h3>Два корпуса</h3><span class="pm">195,3 м², 2 спальни</span><span class="pd">Гостиная в одном корпусе, спальни в другом, между ними двор с деревом.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
+</div><p class="s" style="margin-top:14px">Кадры домов на этой странице: наши эскизы. Картинки получены из 3D-моделей и доведены нейросетью до вида фотографии. Расчёт конструкций и рабочий проект делаются под конкретный участок.</p></div></div><!--/drugie-->
 <dialog id="d" aria-label="Просмотр картинки"><div id="z"></div><div class="c" id="cap"></div><button class="c" id="x" aria-label="Закрыть">×</button><button class="c" id="a" aria-label="Предыдущая">‹</button><button class="c" id="b" aria-label="Следующая">›</button></dialog>
 <script>{
 // p: где стоит камера, t: куда смотрит (метры плана)
