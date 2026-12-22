@@ -145,7 +145,7 @@ document.querySelectorAll('[data-big]').forEach(b=>b.addEventListener('click',()
 z.addEventListener('click',e=>{if(e.target.tagName!=='IMG')return d.close();const r=e.target.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;z.classList.toggle('big');z.scrollTo(fx*z.scrollWidth-innerWidth/2,fy*z.scrollHeight-innerHeight/2)});
 d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 <section id="tech"><div class="w">
-<h2>Как устроена стена</h2>
+<h2>Стена, которая сразу тёплая и сразу готова</h2>
 <p class="lead">Три слоя: бетон, утеплитель, бетон. Утеплитель держит тепло, бетон с двух сторон закрывает и защищает его. В каждом слое бетона своя арматурная сетка. Наружный слой сразу служит фасадом.</p>
 <svg class="wallsvg" viewBox="0 0 1000 440" role="img" aria-label="Схема разреза стены: снаружи холод, бетон, утеплитель, бетон, внутри тепло">
 <defs>
