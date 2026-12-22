@@ -18,7 +18,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .r button.go{text-decoration:underline;text-underline-offset:3px;min-height:44px}
 #v{position:relative;height:min(72vh,720px);background:#dfe7ec;color:#141414;overflow:hidden}#v canvas{display:block;touch-action:none;cursor:grab}#v canvas:active{cursor:grabbing}
 #zb{position:absolute;right:12px;bottom:12px;display:grid;gap:6px}#zb[hidden]{display:none}#zb button{width:48px;height:48px;background:#fff;font-size:24px;text-align:center}
-#on{position:absolute;inset:0;width:100%;height:100%;background:center/cover url(img/axon.jpg);display:grid;place-items:center}#on b{background:var(--y);color:#141414;padding:14px 26px;font-size:18px;font-weight:700}
+#on{position:absolute;inset:0;width:100%;height:100%;background:center/cover url(img/axon.jpg?v=2);display:grid;place-items:center}#on b{background:var(--y);color:#141414;padding:14px 26px;font-size:18px;font-weight:700}
 .t{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.t button{min-height:44px;padding:0 16px;background:var(--bg);color:var(--ink)}.t button[aria-pressed=true]{background:var(--y);color:#141414}
 .pl{background:#fff;padding:8px}
 dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#111;color:#fff}dialog::backdrop{background:#111}
@@ -89,7 +89,7 @@ d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='
 // 3D
 const T=[['Снаружи',v=>v.outside(true)],['Вход и машины',v=>v.outside(true,1)],['Без крыши',v=>v.outside(false)],...ROOMS.map(r=>[r.n,v=>v.room(r.p,r.t)])];
 $('t').innerHTML=T.map((t,i)=>`<button data-t="${i}" aria-pressed="false">${t[0]}</button>`).join('');
-let V;const open=()=>V??=(async()=>{const b=$('on');b.firstChild.textContent='Загружаю дом…';try{const m=await import('./viewer.js'),v=await m.start($('v'));b.remove();$('zb').hidden=false;return v}catch(e){console.error(e);b.firstChild.textContent='3D не открылось. Нажмите ещё раз';V=null;throw e}})();
+let V;const open=()=>V??=(async()=>{const b=$('on');b.firstChild.textContent='Загружаю дом…';try{const m=await import('./viewer.js?v=2'),v=await m.start($('v'));b.remove();$('zb').hidden=false;return v}catch(e){console.error(e);b.firstChild.textContent='3D не открылось. Нажмите ещё раз';V=null;throw e}})();
 const pick=async i=>{try{const v=await open();T[i][1](v);document.querySelectorAll('[data-t]').forEach(b=>{const o=b.dataset.t==i;b.setAttribute('aria-pressed',o);if(o){const t=$('t');t.scrollTo({left:b.offsetLeft-t.offsetLeft-40})}})}catch{}};
 $('zb').onclick=async e=>{const k=e.target.dataset.z;if(k)(await V).zoom(+k)};
 $('on').onclick=()=>pick(0);$('t').onclick=e=>{const b=e.target.closest('[data-t]');if(b)pick(+b.dataset.t)};

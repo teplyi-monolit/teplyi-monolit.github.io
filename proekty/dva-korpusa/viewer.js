@@ -1,18 +1,20 @@
 // 3D-дом: model.json хранит сетки в миллиметрах, x на восток, y на север, z вверх
 import * as T from '../three.module.min.js';
-const COL={concrete:'#c4c3be',ash:'#cfc0a8',oakdark:'#a88a6a',cwood:'#d3bb98',deck:'#968d82',tile:'#b0aca4',black:'#1c1c1e',graph:'#6a6f73',stone:'#bdb9b1',kwhite:'#e6e4de',linen:'#d9d2c4',white:'#f0eeea',rug:'#cfc7b8',rust:'#a8674b',throw:'#5a6b60',log:'#ad9070',ink:'#4a525b',leaf:'#4f7a3c',paper:'#e3dccb',cl0:'#cdc6ba',cl1:'#3c4048',cl2:'#75807c',cl3:'#94694c',cl4:'#e0dcd3',cl5:'#56627c',curtain:'#d2ccbf',mirror:'#cfd6d8',zinc:'#4c5054',plaster:'#e4e2dd',paving:'#b4b0a8',joint:'#8a867f',line:'#f2f1ec',carpaint:'#5a6570',carglass:'#20262b',tyre:'#222426',rim:'#a9adb0',tail:'#a83226',plate:'#ecebe6',graphite:'#3a3d40'};
+const COL={polished:'#a9a8a4',betonform:'#cbc9c4',bowl:'#9b9994',bush:'#5d8048',gravel:'#aaa59c',concrete:'#c4c3be',ash:'#cfc0a8',oakdark:'#a88a6a',cwood:'#d3bb98',deck:'#968d82',tile:'#b0aca4',black:'#1c1c1e',graph:'#6a6f73',stone:'#bdb9b1',kwhite:'#e6e4de',linen:'#d9d2c4',white:'#f0eeea',rug:'#cfc7b8',rust:'#a8674b',throw:'#5a6b60',log:'#ad9070',ink:'#4a525b',leaf:'#4f7a3c',paper:'#e3dccb',cl0:'#cdc6ba',cl1:'#3c4048',cl2:'#75807c',cl3:'#94694c',cl4:'#e0dcd3',cl5:'#56627c',curtain:'#d2ccbf',mirror:'#cfd6d8',zinc:'#4c5054',plaster:'#e4e2dd',paving:'#b4b0a8',joint:'#8a867f',line:'#f2f1ec',carpaint:'#5a6570',carglass:'#20262b',tyre:'#222426',rim:'#a9adb0',tail:'#a83226',plate:'#ecebe6',graphite:'#3a3d40'};
 // рисунок по координатам мира: доски и швы бетона, без файлов текстур
-const PAT={ash:[2.2,.2,.09],cwood:[.14,3,.12],deck:[4,.14,.14],oakdark:[0,0,.05],concrete:[-1,0,.05]};
+const PAT={ash:[2.2,.2,.09],cwood:[.14,3,.12],deck:[4,.14,.14],oakdark:[0,0,.05],concrete:[-1,0,.05],polished:[-2,0,0]};
 const NOISE=`float h2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}`;
 function material(n){
   if(n==='glass')return new T.MeshStandardMaterial({color:'#bfd6d8',transparent:true,opacity:.16,roughness:.05,side:T.DoubleSide,depthWrite:false});
   if(n==='lamp'||n==='fire')return new T.MeshBasicMaterial({color:n==='lamp'?'#fff1d6':'#ff8a2b'});
-  const m=new T.MeshStandardMaterial({color:COL[n]||'#cccccc',roughness:n==='black'?.5:.85,side:T.DoubleSide,flatShading:true}),p=PAT[n];
+  const m=new T.MeshStandardMaterial({color:COL[n]||'#cccccc',roughness:n==='polished'?.38:n==='black'?.5:.85,side:T.DoubleSide,flatShading:true}),p=PAT[n];
+  if(p)m.customProgramCacheKey=()=>n;   // иначе three берёт один шейдер на все рисунки
   if(p)m.onBeforeCompile=s=>{
     s.vertexShader='varying vec3 vW;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvW=(modelMatrix*vec4(position,1.)).xyz;');
     const body=p[0]>0?`vec2 q=vec2(vW.x,-vW.z);${p[0]<p[1]?'q=q.yx;':''}float L=${Math.max(p[0],p[1]).toFixed(2)},B=${Math.min(p[0],p[1]).toFixed(2)};float r=floor(q.y/B);float c=floor(q.x/L+.5*mod(r,2.));
       float t=h2(vec2(r,c))-.5+.7*(vn(vec2(q.x*2.,q.y*45.))-.5);diffuseColor.rgb*=1.+t*${(p[2]*2).toFixed(2)};float e=fract(q.y/B)*B;diffuseColor.rgb*=1.-.35*(1.-smoothstep(.0,.008,min(e,B-e)));`
+      :p[0]===-2?`vec2 q=vec2(vW.x,-vW.z);float n=vn(q*1.1)*.6+vn(q*3.7+4.)*.3+vn(q*13.)*.1-.5;diffuseColor.rgb*=1.+n*.34;vec2 e=fract((q+31.4)/3.)*3.;e=min(e,3.-e);diffuseColor.rgb*=1.-.4*(1.-smoothstep(.0,.009,min(e.x,e.y)));`
       :p[0]<0?`float a=vW.x-vW.z;float n=vn(vec2(a,vW.y)*1.3)*.6+vn(vec2(a,vW.y+vW.x)*7.)*.4-.5;diffuseColor.rgb*=1.+n*.14;float e=fract(a/1.25)*1.25,z=abs(vW.y-2.8);diffuseColor.rgb*=1.-.28*max(1.-smoothstep(.0,.012,min(e,1.25-e)),1.-smoothstep(.0,.008,z));`
       :`diffuseColor.rgb*=1.+.22*(vn(vec2((vW.x-vW.z)*28.,vW.y*1.6))-.5);`;
     s.fragmentShader='varying vec3 vW;\n'+NOISE+'\n'+s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\n{'+body+'}');
@@ -20,7 +22,7 @@ function material(n){
   return m;
 }
 export async function start(box,ui){
-  const res=await fetch('model.json');if(!res.ok)throw new Error('model '+res.status);
+  const res=await fetch('model.json?v=2');if(!res.ok)throw new Error('model '+res.status);
   const data=await res.json();
   const R=new T.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=1.05;
   box.append(R.domElement);
