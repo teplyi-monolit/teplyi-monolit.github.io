@@ -29,7 +29,7 @@ nav .cta{background:var(--wood);opacity:1;padding:10px 16px;border-radius:4px;fo
 .hero{background:var(--dark);color:#ecebe8}
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
 .hero p{font-size:18px;color:#c9c8c4;max-width:34em}
-.hero figure{margin:0}.hero img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:4px}
+.hero figure{margin:0}.hero img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:4px}
 .hero figcaption{font-size:13px;color:#a4a6aa;margin-top:8px}
 .btn{display:inline-block;background:var(--wood);color:#fff;border:0;font:600 16px Inter,sans-serif;padding:14px 22px;border-radius:4px;cursor:pointer;text-decoration:none;min-height:48px}
 .btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
@@ -99,11 +99,25 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 .lam i{display:block;height:18px;border-radius:2px;background:#8f8d88}
 .lam .ins i{background:var(--wood)}
 #tech .pics img{aspect-ratio:4/3}
+#proekty{border-bottom:1px solid var(--line)}
+.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
+.pc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;text-decoration:none;color:inherit;font:inherit;text-align:left;padding:0;cursor:pointer}
+.pc img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform .3s}
+.pc:hover img{transform:scale(1.03)}.pc .pi{overflow:hidden}
+.pc .pt{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{margin:0}.pc .pm{font-size:14px;color:var(--mute)}.pc .pd{font-size:15px}
+.pc .pl{margin-top:auto;padding-top:8px;font-weight:600;color:var(--wood)}.pc .pl.soon{color:var(--mute);font-weight:500}
+.pc:focus-visible{outline:3px solid var(--wood);outline-offset:3px}
+@media(max-width:900px){.pj{grid-template-columns:minmax(0,1fr)}}
+#pv{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#111;color:#fff}#pv::backdrop{background:#111}
+#pv .pz{position:absolute;inset:0;overflow:auto;display:grid;touch-action:pan-x pan-y pinch-zoom}#pv .pz img{margin:auto;max-width:100vw;max-height:100dvh;cursor:zoom-in}#pv .pz.big img{max-width:none;max-height:none;width:max(200vw,1672px);cursor:zoom-out}
+#pv .pcap{position:absolute;left:12px;right:72px;top:12px;background:#111c;padding:10px 14px;font-size:15px;line-height:1.4}
+#pv .px{position:absolute;top:12px;right:12px;width:48px;height:48px;background:#111c;color:#fff;border:0;font-size:26px;cursor:pointer}
 </style>
 </head>
 <body>
 <div class="draft">Черновик сайта. Цены — ориентир, не оферта. Заявки пока никуда не отправляются.</div>
-<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#homes">Дома</a><a class="lk" href="#tech">Технология</a><a class="lk" href="#price">Цены</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#how">Как работаем</a><a class="cta" href="#quiz">Рассчитать дом</a></div></nav>
+<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#homes">Дома</a><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#tech">Технология</a><a class="lk" href="#price">Цены</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#how">Как работаем</a><a class="cta" href="#quiz">Рассчитать дом</a></div></nav>
 
 <header class="hero"><div class="w">
 <div>
@@ -112,7 +126,7 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 <div class="facts"><div><b>3 слоя</b>бетон — утеплитель — бетон</div><div><b>15 лет</b>строим из бетона</div><div><b>5 вопросов</b>до ориентира цены</div></div>
 <a class="btn" href="#quiz">Рассчитать стоимость</a>
 </div>
-<figure><img src="img/gen_forest.jpg" alt="Двухэтажный дом из открытого бетона с деревянным вторым этажом в сосновом лесу"><figcaption>Визуализация будущего дома. Такой дом ещё не построен.</figcaption></figure>
+<figure><a href="/proekty/dva-korpusa/"><img src="img/dva-hero.jpg" width="1400" height="788" alt="Одноэтажный дом «Два корпуса» из открытого бетона: два корпуса с двускатными крышами и двор с деревом"></a><figcaption>Проект «Два корпуса», визуализация. Такой дом ещё не построен.</figcaption></figure>
 </div></header>
 
 <section id="homes" class="alt"><div class="w">
@@ -120,6 +134,21 @@ footer b{color:#ecebe8;font-family:Oswald,sans-serif;font-weight:500;font-size:1
 <p class="lead">Открытый бетон, дерево и большие окна. Ниже — визуализации будущих домов.</p>
 <div class="hg" id="hg"></div>
 </div></section>
+<section id="proekty"><div class="w">
+<h2>Проекты, возможные к реализации</h2>
+<p class="lead">Наши эскизные проекты одноэтажных бетонных домов. Нажмите на дом, чтобы посмотреть его подробно.</p>
+<div class="pj">
+<a class="pc" href="/proekty/dva-korpusa/"><div class="pi"><img src="/proekty/img/dva.jpg" width="1000" height="563" loading="lazy" alt="Дом «Два корпуса»: два бетонных корпуса с двускатными крышами и двор с деревом между ними"></div><div class="pt"><h3>Два корпуса</h3><span class="pm">195,3 м², 2 спальни</span><span class="pd">Гостиная в одном корпусе, спальни в другом, между ними двор с деревом.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
+<button type="button" class="pc" data-big="/proekty/img/dvor-big.jpg" data-cap="Дом-двор. Подробная страница проекта готовится."><div class="pi"><img src="/proekty/img/dvor.jpg" width="1000" height="563" loading="lazy" alt="Дом-двор: одноэтажный бетонный дом с плоской крышей и закрытым садом внутри"></div><div class="pt"><h3>Дом-двор</h3><span class="pm">197,4 м², 2 спальни</span><span class="pd">Комнаты стоят вокруг закрытого сада.</span><span class="pl soon">Страница готовится, нажмите, чтобы увеличить кадр</span></div></button>
+<button type="button" class="pc" data-big="/proekty/img/vert-big.jpg" data-cap="Вертушка. Подробная страница проекта готовится."><div class="pi"><img src="/proekty/img/vert.jpg" width="1000" height="563" loading="lazy" alt="Дом «Вертушка»: бетонный дом с высокой гостиной в центре и крыльями вокруг"></div><div class="pt"><h3>Вертушка</h3><span class="pm">191,4 м², 2 спальни</span><span class="pd">Высокая гостиная в центре, четыре крыла вокруг.</span><span class="pl soon">Страница готовится, нажмите, чтобы увеличить кадр</span></div></button>
+</div>
+<p class="small" style="color:var(--mute);margin-top:14px">Это эскизы: картинки получены из 3D-моделей и доведены нейросетью до вида фотографии. Расчёт конструкций и рабочий проект делаются под конкретный участок.</p>
+</div></section>
+<dialog id="pv" aria-label="Просмотр кадра"><div class="pz"></div><div class="pcap"></div><button type="button" class="px" aria-label="Закрыть">×</button></dialog>
+<script>{const d=document.getElementById('pv'),z=d.querySelector('.pz');
+document.querySelectorAll('[data-big]').forEach(b=>b.addEventListener('click',()=>{z.className='pz';z.innerHTML='';const i=new Image();i.src=b.dataset.big;i.alt=b.querySelector('img').alt;z.append(i);d.querySelector('.pcap').textContent=b.dataset.cap;d.showModal()}));
+z.addEventListener('click',e=>{if(e.target.tagName!=='IMG')return d.close();const r=e.target.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;z.classList.toggle('big');z.scrollTo(fx*z.scrollWidth-innerWidth/2,fy*z.scrollHeight-innerHeight/2)});
+d.querySelector('.px').addEventListener('click',()=>d.close());}</script>
 <section id="tech"><div class="w">
 <h2>Как устроена стена</h2>
 <p class="lead">Три слоя: бетон, утеплитель, бетон. Утеплитель держит тепло, бетон с двух сторон закрывает и защищает его. В каждом слое бетона своя арматурная сетка. Наружный слой сразу служит фасадом.</p>
