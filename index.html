@@ -25,17 +25,21 @@ nav b{font-family:Oswald,sans-serif;font-weight:500;font-size:20px;margin-right:
 nav a{text-decoration:none;font-size:15px;opacity:.85}nav a:hover{opacity:1}
 nav .cta{background:var(--wood);opacity:1;padding:10px 16px;border-radius:4px;font-weight:600;white-space:nowrap}
 @media(max-width:980px){nav .lk{display:none}}
-.hero{background:var(--dark);color:#ecebe8}
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
-.hero p{font-size:18px;color:#c9c8c4;max-width:34em}
-.hero figure{margin:0}.hero img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:4px}
-.hero figcaption{font-size:13px;color:#a4a6aa;margin-top:8px}
+/* первый экран: заголовок на небе; картинка идёт в потоке под текстом, поэтому текст не заходит на дом */
+.hero{position:relative;overflow:hidden;background:linear-gradient(#a3c1ec 58%,#465125 62%);color:#1d1e20;text-align:center}
+.hero .t{position:relative;z-index:2;padding-top:14px}.hero h1{font-size:clamp(34px,3.7vw,64px);line-height:1.08;max-width:19em;margin:0 auto;text-wrap:balance}
+.hero p{font-size:18px;line-height:1.5;max-width:46em;margin:10px auto 0;text-wrap:balance}
+.hero .pic{display:block;width:100%;height:auto;position:relative;left:50%;transform:translateX(-50%);margin-top:-10.5vw;-webkit-mask:linear-gradient(transparent,#000 13%,#000 85%,transparent);mask:linear-gradient(transparent,#000 13%,#000 85%,transparent)}
+.hero .b{position:relative;z-index:2;margin-top:-15.5vw;padding-bottom:28px;text-align:left}
+.hero .bar1{background:rgba(247,246,243,.95);border-radius:6px;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.facts{display:flex;gap:28px}.facts div{font-size:14px;line-height:1.35;color:#4b4d51}.facts b{display:block;font:600 26px/1.2 Oswald,sans-serif;color:#1d1e20;white-space:nowrap}
+.hero .k{display:flex;gap:12px}.hero .btn{text-align:center;white-space:nowrap}
+nav{transition:background .2s,color .2s}nav.sky{background:#a3c1ec;color:#1d1e20}nav.sky a{opacity:1}nav .cta,.mm div a{color:#fff}
+@media(max-width:900px){.hero .bar1{flex-direction:column;align-items:stretch;gap:16px}.facts{justify-content:space-between;gap:12px}.hero .k .btn{flex:1}}
+@media(max-width:600px){.hero,.hero h1{text-align:left}.hero p{font-size:16px}.hero .pic{width:138%;margin-top:-9vw;-webkit-mask:linear-gradient(transparent,#000 13%,#000 75%,transparent);mask:linear-gradient(transparent,#000 13%,#000 75%,transparent)}.hero .b{margin-top:-20vw;padding-bottom:20px}.hero .bar1{padding:16px}.facts b{font-size:19px}.facts div{font-size:12px}.hero .k{flex-direction:column}}
 .btn{display:inline-block;background:var(--wood);color:#fff;border:0;font:600 16px Inter,sans-serif;padding:14px 22px;border-radius:4px;cursor:pointer;text-decoration:none;min-height:48px}
 .btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
 .btn:focus-visible,input:focus-visible,label.opt:focus-within{outline:3px solid var(--wood);outline-offset:2px}
-.facts{display:flex;flex-wrap:wrap;gap:28px;margin:28px 0}
-.facts div{font-size:14px;color:#a4a6aa}.facts b{display:block;font:600 30px Oswald,sans-serif;color:#ecebe8}
-@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr)}.hero img{aspect-ratio:4/3}}
 section{padding:72px 0}
 section.alt{background:var(--card)}
 .lead{font-size:18px;color:var(--mute);max-width:42em;margin-bottom:32px}
@@ -150,18 +154,19 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 </head>
 <body>
 <div class="draft">Сайт носит чисто информационный характер. Цены и сроки: ориентир, не оферта. Заявки пока никуда не отправляются.</div>
-<nav><div class="w"><b>Тёплый монолит</b><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#beton">Отделка</a><a class="lk" href="#pol">Пол</a><a class="lk" href="#tech">Стена</a><a class="lk" href="#price">Цена</a><a class="lk" href="#srok">Срок</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#faq">Вопросы</a><a class="cta" href="#quiz">Рассчитать дом</a><details class="mm"><summary aria-label="Меню">☰</summary><div><a href="#proekty">Проекты</a><a href="#beton">Отделка</a><a href="#pol">Пол</a><a href="#tech">Стена</a><a href="#price">Цена</a><a href="#srok">Срок</a><a href="#team">Опыт</a><a href="#faq">Вопросы</a></div></details></div></nav>
+<nav class="sky"><div class="w"><b>Тёплый монолит</b><a class="lk" href="#proekty">Проекты</a><a class="lk" href="#beton">Отделка</a><a class="lk" href="#pol">Пол</a><a class="lk" href="#tech">Стена</a><a class="lk" href="#price">Цена</a><a class="lk" href="#srok">Срок</a><a class="lk" href="#team">Опыт</a><a class="lk" href="#faq">Вопросы</a><a class="cta" href="#quiz">Рассчитать дом</a><details class="mm"><summary aria-label="Меню">☰</summary><div><a href="#proekty">Проекты</a><a href="#beton">Отделка</a><a href="#pol">Пол</a><a href="#tech">Стена</a><a href="#price">Цена</a><a href="#srok">Срок</a><a href="#team">Опыт</a><a href="#faq">Вопросы</a></div></details></div></nav>
+<script>{const n=document.querySelector("nav"),f=()=>n.classList.toggle("sky",scrollY<40);addEventListener("scroll",f,{passive:true});f()}</script>
 <script>{const m=document.querySelector(".mm");m.addEventListener("click",e=>{if(e.target.closest("a"))m.open=false});document.addEventListener("click",e=>{if(!m.contains(e.target))m.open=false})}</script>
 
-<header class="hero"><div class="w">
-<div>
+<header class="hero"><div class="t"><div class="w">
 <h1>Стильный тёплый дом из бетона уже с внутренней и внешней отделкой</h1>
 <p>Когда дом построен, он уже готов снаружи и внутри: фасад, стены и пол из гладкого бетона. Строим частные дома по России.</p>
+</div></div>
+<img class="pic" src="img/dva-hero3.jpg" width="1672" height="941" fetchpriority="high" alt="Одноэтажный дом «Два корпуса» из открытого бетона: два корпуса с двускатными крышами и двор с деревом">
+<div class="b"><div class="w"><div class="bar1">
 <div class="facts"><div><b>3 слоя</b>бетон — утеплитель — бетон</div><div><b>15 лет</b>строим из бетона</div><div><b>5 вопросов</b>до ориентира цены</div></div>
-<a class="btn" href="#quiz">Рассчитать стоимость</a>
-</div>
-<figure><a href="/proekty/dva-korpusa/"><img src="img/dva-hero2.jpg" width="1400" height="788" alt="Одноэтажный дом «Два корпуса» из открытого бетона: два корпуса с двускатными крышами и двор с деревом"></a></figure>
-</div></header>
+<div class="k"><a class="btn" href="#quiz">Рассчитать стоимость</a><a class="btn ghost" href="/proekty/dva-korpusa/">Смотреть этот дом</a></div>
+</div></div></div></header>
 
 <section id="proekty"><div class="w">
 <h2>Проекты, возможные к реализации</h2>
