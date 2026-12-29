@@ -1,6 +1,6 @@
 // 3D-дом: model.json хранит сетки в миллиметрах, x на восток, y на север, z вверх
 import * as T from '../three.module.min.js';
-import{Reflector}from'./reflector.js?v=21';
+import{Reflector}from'./reflector.js?v=22';
 const COL={shtora:'#d8cfbf',tvscr:'#0c0d0f',stove:'#1b1b1d',talc:'#6f7674',chamotte:'#6a5c4e',panel:'#2b2c2f',thuja:'#4b6b3a',soil:'#4a3b2d',roofslab:'#a2a8ab',ember:'#7a1f08',barklog:'#4a3a2e',leather:'#b8692f',led:'#fff1d6',blue:'#4a6478',lawngrid:'#a3b08c',sand:'#dccfae',betonform:'#a9afb2',bowl:'#9b9994',bush:'#5d8048',gravel:'#aaa59c',stonefloor:'#d9d3c7',green:'#5f7f69',terracotta:'#c0694a',courtgrass:'#7f9a62',polished:'#a9a8a4',kblue:'#4d6a8f',mustard:'#d2a240',brick:'#a9583f',copper:'#b0785a',cw2:'#d3bb98',concrete:'#9fa5a8',ash:'#cfc0a8',oakdark:'#a88a6a',cwood:'#d3bb98',deck:'#968d82',tile:'#b0aca4',black:'#1c1c1e',graph:'#c7b698',orekh:'#76503a',walt:'#76503a',waltx:'#76503a',keramika:'#eeece7',dark:'#353534',seat:'#d3c4a8',cognac:'#9c5a30',linc:'#bcaa8b',stone:'#bdb9b1',kwhite:'#e6e4de',linen:'#d9d2c4',white:'#f0eeea',rug:'#cfc7b8',rust:'#a8674b',throw:'#5a6b60',log:'#ad9070',ink:'#3a3a3a',leaf:'#4f7a3c',paper:'#e3dccb',cl0:'#cdc6ba',cl1:'#3c4048',cl2:'#75807c',cl3:'#94694c',cl4:'#e0dcd3',cl5:'#56627c',curtain:'#d2ccbf',mirror:'#cfd6d8',zinc:'#4c5054',plaster:'#e4e2dd',paving:'#b4b0a8',joint:'#8a867f',line:'#f2f1ec',carpaint:'#5a6570',carglass:'#20262b',tyre:'#222426',rim:'#a9adb0',tail:'#a83226',plate:'#ecebe6',graphite:'#3a3d40'};
 // рисунок по координатам мира: доски и швы бетона, без файлов текстур
 const PAT={ash:[2.2,.2,.09],cwood:[.14,3,.12],cw2:[3,.14,.12],deck:[4,.14,.14],oakdark:[0,0,.05],orekh:[0,0,.05],concrete:[-1,0,.05],polished:[-2,0,0]};
@@ -23,7 +23,7 @@ function material(n){
   return m;
 }
 export async function start(box,cfg){
-  const res=await fetch('model.json?v=21');if(!res.ok)throw new Error('model '+res.status);
+  const res=await fetch('model.json?v=22');if(!res.ok)throw new Error('model '+res.status);
   const data=await res.json();
   const R=new T.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=1.05;
   box.append(R.domElement);
