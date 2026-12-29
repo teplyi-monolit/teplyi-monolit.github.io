@@ -150,6 +150,20 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 .vs{margin-top:16px;max-width:1000px}.vr{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid #3a3c41}
 .vr span:last-child{color:#a4a6aa}.vh{border:0;padding:0 0 10px}.vh span{font:500 21px Oswald,sans-serif}.vh span:nth-child(2){color:#d0905c}
 @media(max-width:700px){.vh{display:none}.vr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 16px;font-size:15px}.vr b{grid-column:1/-1}.vr span::before{content:attr(data-h);display:block;font-size:13px;color:#d0905c}.vr span:last-child::before{color:#a4a6aa}}
+/*vid112*/.hero{position:relative;background:linear-gradient(#848948 50%,#595b24 60%);color:#fff}
+.hero .bar1{color:#1d1e20}.hero .bar1 .ghost{color:#1d1e20;border-color:#1d1e20}
+.hero h1,.hero .ht p,.hero .t p{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.55)}
+.hero .pic{display:block;width:100%;object-fit:cover;object-position:top;-webkit-mask:none;mask:none}
+@media(min-width:601px){.hero .ht,.hero .t{height:0;padding-top:0;padding-bottom:0;background:none;z-index:2}.hero .ht h1,.hero .t h1{padding-top:14px;margin-bottom:4px}
+.hero .ht::before,.hero .t::before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:210px;background:linear-gradient(rgba(20,26,12,.55),rgba(20,26,12,.42) 60%,transparent);pointer-events:none}}
+@media(min-width:1000px){.hero .pic{height:calc(56.5vw + 128px);aspect-ratio:auto}}
+@media(max-width:600px){.hero{background:linear-gradient(#717240 50%,#636728 60%)}.hero .pic{height:auto;aspect-ratio:auto;-webkit-mask:linear-gradient(transparent,#000 9%,#000 94%,transparent);mask:linear-gradient(transparent,#000 9%,#000 94%,transparent)}}
+.hero .pic{left:0;transform:none;margin-top:0}.hero .b{margin-top:-132px;height:132px;padding:0;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:20px}.hero .b .w{width:100%}
+nav.sky{background:#464c27;color:#fff}
+@media(min-width:1000px){.hero h1{font-size:clamp(28px,2.95vw,56px);white-space:nowrap;max-width:none}.hero h1 br{display:none}.hero .t p{max-width:none}.hero .t .w,.hero .t{max-width:none;padding-inline:0}}
+@media(max-width:999px){.hero .b{height:auto;margin-top:-13vw}}
+@media(max-width:600px){nav.sky{background:#717240}.hero .pic{width:100%;margin-top:-36vw}.hero .b{margin-top:-33vw}}
+/*konec112*/
 </style>
 </head>
 <body>
@@ -162,17 +176,17 @@ nav .lk{padding:10px 0}nav .cta{color:#fff;min-height:44px;display:inline-flex;a
 <h1>Стильный тёплый дом из бетона уже с внутренней и внешней отделкой</h1>
 <p>Когда дом построен, он уже готов снаружи и внутри: фасад, стены и пол из гладкого бетона. Строим частные дома по России.</p>
 </div></div>
-<img class="pic" src="img/dva-hero3.jpg" width="1672" height="941" fetchpriority="high" alt="Одноэтажный дом «Два корпуса» из открытого бетона: два корпуса с двускатными крышами и двор с деревом">
+<picture><source media="(max-width:600px)" srcset="img/dom112-tel.jpg?v=21" width="1100" height="1816"><img class="pic" src="img/dom112-shir.jpg?v=21" width="2000" height="1420" fetchpriority="high" alt="Бетонный дом сверху: терраса на крыше с диваном, лежаками и перголой, туи по краю, лестница из сада, стеклянная стена зала"></picture>
 <div class="b"><div class="w"><div class="bar1">
 <div class="facts"><div><b>3 слоя</b>бетон — утеплитель — бетон</div><div><b>15 лет</b>строим из бетона</div><div><b>5 вопросов</b>до ориентира цены</div></div>
-<div class="k"><a class="btn" href="#quiz">Рассчитать стоимость</a><a class="btn ghost" href="/proekty/dva-korpusa/">Смотреть этот дом</a></div>
+<div class="k"><a class="btn" href="#quiz">Рассчитать стоимость</a><a class="btn ghost" href="/proekty/dom-100/">Смотреть этот дом</a></div>
 </div></div></div></header>
 
 <section id="proekty"><div class="w">
 <h2>Проекты, возможные к реализации</h2>
 <p class="lead">Наши эскизные проекты одноэтажных бетонных домов. Нажмите на дом, чтобы посмотреть его подробно.</p>
 <div class="pj">
-<a class="pc" id="dom-100" style="scroll-margin-top:90px" href="/proekty/dom-100/"><div class="pi"><img src="/proekty/img/dom100-3.jpg" width="1000" height="563" loading="lazy" alt="Дом на четырёх сотках вечером, вид сверху: терраса на крыше с лежаками, перголой и туями, стеклянная стена гостиной"></div><div class="pt"><h3>Дом на четырёх сотках</h3><span class="pm">100 м², 3 спальни</span><span class="pd">Без коридоров: из зала с кухней двери в детские, спальню и ванную. На крыше терраса за туями.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
+<a class="pc" id="dom-100" style="scroll-margin-top:90px" href="/proekty/dom-100/"><div class="pi"><img src="/proekty/img/dom112.jpg" width="1000" height="562" loading="lazy" alt="Бетонный дом сверху: терраса на крыше с диваном, лежаками и перголой, туи по краю, лестница из сада, стеклянная стена зала"></div><div class="pt"><h3>Дом на четырёх сотках</h3><span class="pm">112 м², 3 спальни</span><span class="pd">Без коридоров, с тёплой прихожей и террасой 100 м² на крыше.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
 <a class="pc" href="/proekty/dom-dvor/"><div class="pi"><img src="/proekty/img/dvor4.jpg" width="1000" height="563" loading="lazy" alt="Дом-двор: одноэтажный бетонный дом с плоской крышей и закрытым садом внутри"></div><div class="pt"><h3>Дом-двор</h3><span class="pm">197,4 м², 2 спальни</span><span class="pd">Комнаты стоят вокруг закрытого сада.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
 <a class="pc" href="/proekty/vertushka/"><div class="pi"><img src="/proekty/img/vert5.jpg" width="1000" height="563" loading="lazy" alt="Дом «Вертушка»: бетонный дом с высокой гостиной в центре и крыльями вокруг"></div><div class="pt"><h3>Вертушка</h3><span class="pm">191,4 м², 2 спальни</span><span class="pd">Высокая гостиная в центре, четыре крыла вокруг.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>
 <a class="pc" href="/proekty/dva-korpusa/"><div class="pi"><img src="/proekty/img/dva3.jpg" width="1000" height="563" loading="lazy" alt="Дом «Два корпуса»: два бетонных корпуса с двускатными крышами и двор с деревом между ними"></div><div class="pt"><h3>Два корпуса</h3><span class="pm">195,3 м², 2 спальни</span><span class="pd">Гостиная в одном корпусе, спальни в другом, между ними двор с деревом.</span><span class="pl">Смотреть проект: 3D, комнаты, план →</span></div></a>

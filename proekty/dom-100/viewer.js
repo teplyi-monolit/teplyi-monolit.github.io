@@ -1,14 +1,14 @@
 // 3D-дом: model.json хранит сетки в миллиметрах, x на восток, y на север, z вверх
 import * as T from '../three.module.min.js';
-import{Reflector}from'./reflector.js?v=2';
-const COL={thuja:'#4b6b3a',soil:'#4a3b2d',roofslab:'#bdb9b1',ember:'#7a1f08',barklog:'#4a3a2e',leather:'#b8692f',led:'#fff1d6',blue:'#4a6478',lawngrid:'#a3b08c',sand:'#dccfae',betonform:'#cbc9c4',bowl:'#9b9994',bush:'#5d8048',gravel:'#aaa59c',stonefloor:'#d9d3c7',green:'#5f7f69',terracotta:'#c0694a',courtgrass:'#7f9a62',polished:'#a9a8a4',kblue:'#4d6a8f',mustard:'#d2a240',brick:'#a9583f',copper:'#b0785a',cw2:'#d3bb98',concrete:'#c4c3be',ash:'#cfc0a8',oakdark:'#a88a6a',cwood:'#d3bb98',deck:'#968d82',tile:'#b0aca4',black:'#1c1c1e',graph:'#6a6f73',stone:'#bdb9b1',kwhite:'#e6e4de',linen:'#d9d2c4',white:'#f0eeea',rug:'#cfc7b8',rust:'#a8674b',throw:'#5a6b60',log:'#ad9070',ink:'#4a525b',leaf:'#4f7a3c',paper:'#e3dccb',cl0:'#cdc6ba',cl1:'#3c4048',cl2:'#75807c',cl3:'#94694c',cl4:'#e0dcd3',cl5:'#56627c',curtain:'#d2ccbf',mirror:'#cfd6d8',zinc:'#4c5054',plaster:'#e4e2dd',paving:'#b4b0a8',joint:'#8a867f',line:'#f2f1ec',carpaint:'#5a6570',carglass:'#20262b',tyre:'#222426',rim:'#a9adb0',tail:'#a83226',plate:'#ecebe6',graphite:'#3a3d40'};
+import{Reflector}from'./reflector.js?v=21';
+const COL={shtora:'#d8cfbf',tvscr:'#0c0d0f',stove:'#1b1b1d',talc:'#6f7674',chamotte:'#6a5c4e',panel:'#2b2c2f',thuja:'#4b6b3a',soil:'#4a3b2d',roofslab:'#a2a8ab',ember:'#7a1f08',barklog:'#4a3a2e',leather:'#b8692f',led:'#fff1d6',blue:'#4a6478',lawngrid:'#a3b08c',sand:'#dccfae',betonform:'#a9afb2',bowl:'#9b9994',bush:'#5d8048',gravel:'#aaa59c',stonefloor:'#d9d3c7',green:'#5f7f69',terracotta:'#c0694a',courtgrass:'#7f9a62',polished:'#a9a8a4',kblue:'#4d6a8f',mustard:'#d2a240',brick:'#a9583f',copper:'#b0785a',cw2:'#d3bb98',concrete:'#9fa5a8',ash:'#cfc0a8',oakdark:'#a88a6a',cwood:'#d3bb98',deck:'#968d82',tile:'#b0aca4',black:'#1c1c1e',graph:'#c7b698',orekh:'#76503a',walt:'#76503a',waltx:'#76503a',keramika:'#eeece7',dark:'#353534',seat:'#d3c4a8',cognac:'#9c5a30',linc:'#bcaa8b',stone:'#bdb9b1',kwhite:'#e6e4de',linen:'#d9d2c4',white:'#f0eeea',rug:'#cfc7b8',rust:'#a8674b',throw:'#5a6b60',log:'#ad9070',ink:'#3a3a3a',leaf:'#4f7a3c',paper:'#e3dccb',cl0:'#cdc6ba',cl1:'#3c4048',cl2:'#75807c',cl3:'#94694c',cl4:'#e0dcd3',cl5:'#56627c',curtain:'#d2ccbf',mirror:'#cfd6d8',zinc:'#4c5054',plaster:'#e4e2dd',paving:'#b4b0a8',joint:'#8a867f',line:'#f2f1ec',carpaint:'#5a6570',carglass:'#20262b',tyre:'#222426',rim:'#a9adb0',tail:'#a83226',plate:'#ecebe6',graphite:'#3a3d40'};
 // рисунок по координатам мира: доски и швы бетона, без файлов текстур
-const PAT={ash:[2.2,.2,.09],cwood:[.14,3,.12],cw2:[3,.14,.12],deck:[4,.14,.14],oakdark:[0,0,.05],concrete:[-1,0,.05],polished:[-2,0,0]};
+const PAT={ash:[2.2,.2,.09],cwood:[.14,3,.12],cw2:[3,.14,.12],deck:[4,.14,.14],oakdark:[0,0,.05],orekh:[0,0,.05],concrete:[-1,0,.05],polished:[-2,0,0]};
 const NOISE=`float h2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}`;
 function material(n){
   if(n==='glass')return new T.MeshStandardMaterial({color:'#bfd6d8',transparent:true,opacity:.16,roughness:.05,side:T.DoubleSide,depthWrite:false});
-  if(n==='lamp'||n==='led'||n==='fire'||n==='flame'||n==='ember')return new T.MeshBasicMaterial({color:{fire:'#f5701a',flame:'#ffd36b',ember:'#c63a0c'}[n]||'#fff1d6'});
+  if(n==='lamp'||n==='led'||n==='ledw'||n==='fire'||n==='flame'||n==='ember')return new T.MeshBasicMaterial({color:{fire:'#f5701a',flame:'#ffd36b',ember:'#c63a0c',ledw:'#ffe3bd'}[n]||'#fff1d6'});
   const m=new T.MeshStandardMaterial({color:COL[n]||'#cccccc',roughness:n==='polished'?.38:n==='black'?.5:.85,side:T.DoubleSide,flatShading:true}),p=PAT[n];
   if(p)m.customProgramCacheKey=()=>n;   // иначе three берёт один шейдер на все рисунки
   if(p)m.onBeforeCompile=s=>{
@@ -23,7 +23,7 @@ function material(n){
   return m;
 }
 export async function start(box,cfg){
-  const res=await fetch('model.json?v=2');if(!res.ok)throw new Error('model '+res.status);
+  const res=await fetch('model.json?v=21');if(!res.ok)throw new Error('model '+res.status);
   const data=await res.json();
   const R=new T.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=1.05;
   box.append(R.domElement);
@@ -47,16 +47,16 @@ export async function start(box,cfg){
   const tree=(x,y,h,r)=>{const t=new T.Mesh(new T.CylinderGeometry(.05,.08,h*.7,8),bark);t.position.set(x,h*.35-.15,-y);t.castShadow=true;S.add(t);for(const[a,b,c,s]of[[0,0,.82,1],[.5,.2,.68,.7],[-.45,.3,.72,.75],[.1,-.5,.7,.7]]){const k=new T.Mesh(new T.IcosahedronGeometry(r*s,2),leaf);k.position.set(x+a*r,h*c,-y+b*r);k.scale.y=.75;k.castShadow=true;S.add(k)}};
   for(const[x,y,h,q]of cfg.trees)tree(x,y,h,q);
   const hemi=new T.HemisphereLight('#f6f8fb','#d9d1c5',2.1);S.add(hemi);
-  const sun=new T.DirectionalLight('#fff0d8',2.6);sun.position.set(-6,22,14);sun.target.position.set(5,0,-7);S.add(sun,sun.target);
+  const sun=new T.DirectionalLight('#fff0d8',2.6);sun.position.set(16,22,14);sun.target.position.set(5,0,-7);S.add(sun,sun.target);
   sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-24,right:24,top:24,bottom:-24,near:1,far:60});sun.shadow.bias=-.0004;sun.shadow.normalBias=.03;
-  const inner=new T.DirectionalLight('#ffe9cf',.7);inner.position.set(8,5,-3);S.add(inner);
-  let mode='orbit',yaw=-.45,pit=.42,dist=30,tgt=new T.Vector3(5,1.2,-7),eye=new T.Vector3(),fly=null,need=true;
+  const inner=new T.DirectionalLight('#ffe9cf',.7);inner.position.set(2,5,-3);S.add(inner);
+  let mode='orbit',yaw=.45,pit=.42,dist=30,tgt=new T.Vector3(5,1.2,-7),eye=new T.Vector3(),fly=null,need=true;
   const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
   function place(){
     if(mode==='orbit'){cam.fov=42;cam.position.set(tgt.x+dist*Math.cos(pit)*Math.sin(yaw),tgt.y+dist*Math.sin(pit),tgt.z+dist*Math.cos(pit)*Math.cos(yaw));cam.lookAt(tgt)}
     else{cam.fov=cam.aspect<1?84:68;cam.position.copy(eye);cam.lookAt(eye.x-Math.sin(yaw)*Math.cos(pit),eye.y+Math.sin(pit),eye.z-Math.cos(yaw)*Math.cos(pit))}
     cam.updateProjectionMatrix();need=true}
-  function outside(roof,street){live(false);mode='orbit';fly=null;G.roof.visible=roof;const q=street?cfg.s:cfg.c;tgt.set(q[0],1.2,q[1]);yaw=street?cfg.sy:-.45;pit=street?.3:roof?.34:.95;dist=(street?21:roof?30:28)*(cam.aspect<1.2?1.35:1);place()}
+  function outside(roof,street){live(false);mode='orbit';fly=null;G.roof.visible=roof;const q=street?cfg.s:cfg.c;tgt.set(q[0],1.2,q[1]);yaw=street?cfg.sy:.45;pit=street?.3:roof?.34:.95;dist=(street?21:roof?30:28)*(cam.aspect<1.2?1.35:1);place()}
   function room(p,t,k=-.08){live(true);G.roof.visible=true;mode='walk';fly=null;eye.set(p[0],(p[2]||0)+1.6,-p[1]);yaw=Math.atan2(-(t[0]-p[0]),t[1]-p[1]);pit=k;place()}
   const size=()=>{const w=box.clientWidth,h=box.clientHeight;R.setSize(w,h);cam.aspect=w/h;place()};new ResizeObserver(size).observe(box);
   const P=new Map;let moved=0,pinch=0;const c=R.domElement,clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
